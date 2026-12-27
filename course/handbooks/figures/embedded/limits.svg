@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" width="760" height="200" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>What a pin may and may not drive</title>
+<rect width="760" height="200" fill="#fff"/>
+<rect x="40" y="60" width="680" height="40" fill="#fff" stroke="#222" stroke-width="2" />
+<rect x="40" y="60" width="130" height="40" fill="#d7ecdd" stroke="#222" stroke-width="2" />
+<rect x="170" y="60" width="110" height="40" fill="#fff0c4" stroke="#222" stroke-width="2" />
+<rect x="280" y="60" width="440" height="40" fill="#f3cfcf" stroke="#222" stroke-width="2" />
+<text x="105" y="85" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >LED, signal</text>
+<text x="225" y="85" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >near limit</text>
+<text x="500" y="85" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >motor, speaker, strip of lights: use a driver</text>
+<text x="40" y="45" text-anchor="start" fill="#222" font-size="15" font-weight="400" >0 mA</text>
+<text x="280" y="45" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400" >the pin’s limit, from the datasheet</text>
+<text x="380" y="140" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >The whole chip has a limit too: add up the current of all its pins</text>
+<text x="380" y="165" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >Not to scale</text>
+</svg>
