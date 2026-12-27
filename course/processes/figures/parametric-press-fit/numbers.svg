@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Thickness, kerf and slot</title>
+<rect width="760" height="300" fill="#fff"/>
+<rect x="60" y="120" width="90" height="40" fill="#e3c999" stroke="#222" stroke-width="2" />
+<line x1="40" y1="120" x2="40" y2="160" stroke="#28466e" stroke-width="2" />
+<line x1="34" y1="120" x2="46" y2="120" stroke="#28466e" stroke-width="2" />
+<line x1="34" y1="160" x2="46" y2="160" stroke="#28466e" stroke-width="2" />
+<text x="105" y="185" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >edge of the sheet</text>
+<text x="105" y="235" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >thickness</text>
+<text x="105" y="256" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >calipers, this sheet</text>
+<path d="M240 80 H360 V190 H240 Z" fill="#e3c999" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M232 72 H368 V198 H232 Z" fill="none" stroke="#8c2828" stroke-width="8" stroke-linejoin="round" stroke-opacity=".35"/>
+<path d="M236 76 H364 V194 H236 Z" fill="none" stroke="#28466e" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="300" y="235" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >kerf</text>
+<text x="300" y="256" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >drawn − measured</text>
+<path d="M470 80 H690 V190 H600 V120 H560 V190 H470 Z" fill="#e3c999" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<line x1="560" y1="205" x2="600" y2="205" stroke="#28466e" stroke-width="2" />
+<line x1="560" y1="199" x2="560" y2="211" stroke="#28466e" stroke-width="2" />
+<line x1="600" y1="199" x2="600" y2="211" stroke="#28466e" stroke-width="2" />
+<text x="580" y="235" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >slot</text>
+<text x="580" y="256" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >the drawn width that won the test</text>
+<text x="380" y="30" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Three measured numbers drive every joint</text>
+<text x="380" y="288" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >Blue: what you draw or measure. Red: what the beam burns away</text>
+</svg>

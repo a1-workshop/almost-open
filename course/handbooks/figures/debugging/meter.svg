@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>How to connect a meter for voltage, current and resistance</title>
+<rect width="760" height="300" fill="#fff"/>
+<line x1="40" y1="70" x2="220" y2="70" stroke="#222" stroke-width="2" />
+<line x1="40" y1="210" x2="220" y2="210" stroke="#222" stroke-width="2" />
+<line x1="40" y1="70" x2="40" y2="125" stroke="#222" stroke-width="2" />
+<line x1="40" y1="155" x2="40" y2="210" stroke="#222" stroke-width="2" />
+<line x1="24" y1="125" x2="56" y2="125" stroke="#222" stroke-width="3" />
+<line x1="32" y1="137" x2="48" y2="137" stroke="#222" stroke-width="3" />
+<line x1="24" y1="147" x2="56" y2="147" stroke="#222" stroke-width="3" />
+<line x1="32" y1="157" x2="48" y2="157" stroke="#222" stroke-width="3" />
+<line x1="220" y1="70" x2="220" y2="110" stroke="#222" stroke-width="2" />
+<rect x="206" y="110" width="28" height="60" fill="#e3c999" stroke="#222" stroke-width="2" />
+<line x1="220" y1="170" x2="220" y2="210" stroke="#222" stroke-width="2" />
+<line x1="290" y1="70" x2="470" y2="70" stroke="#222" stroke-width="2" />
+<line x1="290" y1="210" x2="470" y2="210" stroke="#222" stroke-width="2" />
+<line x1="290" y1="70" x2="290" y2="125" stroke="#222" stroke-width="2" />
+<line x1="290" y1="155" x2="290" y2="210" stroke="#222" stroke-width="2" />
+<line x1="274" y1="125" x2="306" y2="125" stroke="#222" stroke-width="3" />
+<line x1="282" y1="137" x2="298" y2="137" stroke="#222" stroke-width="3" />
+<line x1="274" y1="147" x2="306" y2="147" stroke="#222" stroke-width="3" />
+<line x1="282" y1="157" x2="298" y2="157" stroke="#222" stroke-width="3" />
+<line x1="470" y1="70" x2="470" y2="110" stroke="#222" stroke-width="2" />
+<rect x="456" y="110" width="28" height="60" fill="#e3c999" stroke="#222" stroke-width="2" />
+<line x1="470" y1="170" x2="470" y2="210" stroke="#222" stroke-width="2" />
+<line x1="540" y1="70" x2="720" y2="70" stroke="#222" stroke-width="2" />
+<line x1="540" y1="210" x2="720" y2="210" stroke="#222" stroke-width="2" />
+<line x1="540" y1="70" x2="540" y2="125" stroke="#222" stroke-width="2" />
+<line x1="540" y1="155" x2="540" y2="210" stroke="#222" stroke-width="2" />
+<text x="540" y="145" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400" >off</text>
+<line x1="720" y1="70" x2="720" y2="110" stroke="#222" stroke-width="2" />
+<rect x="706" y="110" width="28" height="60" fill="#e3c999" stroke="#222" stroke-width="2" />
+<line x1="720" y1="170" x2="720" y2="210" stroke="#222" stroke-width="2" />
+<line x1="220" y1="80" x2="150" y2="80" stroke="#8c2828" stroke-width="2" />
+<line x1="150" y1="80" x2="150" y2="114" stroke="#8c2828" stroke-width="2" />
+<line x1="220" y1="200" x2="150" y2="200" stroke="#222" stroke-width="2" />
+<line x1="150" y1="200" x2="150" y2="166" stroke="#222" stroke-width="2" />
+<circle cx="220" cy="80" r="4" fill="#8c2828" stroke="#222" stroke-width="2" />
+<circle cx="220" cy="200" r="4" fill="#222" stroke="#222" stroke-width="2" />
+<rect x="116" y="114" width="68" height="52" fill="#ffe9a8" stroke="#222" stroke-width="2" rx="8"/>
+<rect x="126" y="122" width="48" height="18" fill="#fff" stroke="#222" stroke-width="1.2" />
+<text x="150" y="157" text-anchor="middle" fill="#222" font-size="13" font-weight="400" >V</text>
+<line x1="348" y1="70" x2="412" y2="70" stroke="#fff" stroke-width="5" />
+<rect x="346" y="44" width="68" height="52" fill="#ffe9a8" stroke="#222" stroke-width="2" rx="8"/>
+<rect x="356" y="52" width="48" height="18" fill="#fff" stroke="#222" stroke-width="1.2" />
+<text x="380" y="87" text-anchor="middle" fill="#222" font-size="13" font-weight="400" >A</text>
+<line x1="720" y1="95" x2="650" y2="95" stroke="#8c2828" stroke-width="2" />
+<line x1="650" y1="95" x2="650" y2="114" stroke="#8c2828" stroke-width="2" />
+<line x1="720" y1="190" x2="650" y2="190" stroke="#222" stroke-width="2" />
+<line x1="650" y1="190" x2="650" y2="166" stroke="#222" stroke-width="2" />
+<circle cx="720" cy="95" r="4" fill="#8c2828" stroke="#222" stroke-width="2" />
+<circle cx="720" cy="190" r="4" fill="#222" stroke="#222" stroke-width="2" />
+<rect x="616" y="114" width="68" height="52" fill="#ffe9a8" stroke="#222" stroke-width="2" rx="8"/>
+<rect x="626" y="122" width="48" height="18" fill="#fff" stroke="#222" stroke-width="1.2" />
+<text x="650" y="157" text-anchor="middle" fill="#222" font-size="13" font-weight="400" >Ω</text>
+<text x="130" y="245" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Voltage</text>
+<text x="130" y="266" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >across the part, power on</text>
+<text x="380" y="245" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Current</text>
+<text x="380" y="266" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >in line with it, never across</text>
+<text x="630" y="245" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Resistance</text>
+<text x="630" y="266" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >power off, one leg lifted</text>
+</svg>

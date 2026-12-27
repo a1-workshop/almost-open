@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Tape the whole blank to a flat bed</title>
+<rect width="760" height="240" fill="#fff"/>
+<rect x="40" y="150" width="300" height="24" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<rect x="50" y="142" width="280" height="8" fill="#f3d58b" stroke="#222" stroke-width="2" />
+<rect x="50" y="122" width="280" height="20" fill="#c9b27c" stroke="#222" stroke-width="2" />
+<line x1="50" y1="121" x2="330" y2="121" stroke="#d08a4e" stroke-width="4" />
+<text x="190" y="205" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="700" >Taped all over</text>
+<text x="190" y="226" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >same depth everywhere</text>
+<rect x="420" y="150" width="300" height="24" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<rect x="430" y="142" width="40" height="8" fill="#f3d58b" stroke="#222" stroke-width="2" />
+<rect x="670" y="142" width="40" height="8" fill="#f3d58b" stroke="#222" stroke-width="2" />
+<path d="M430 142 Q570 92 710 142 V122 Q570 72 430 122 Z" fill="#c9b27c" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M430 122 Q570 72 710 122" fill="none" stroke="#d08a4e" stroke-width="4" stroke-linejoin="round" />
+<line x1="570" y1="45" x2="570.0" y2="82.0" stroke="#8c2828" stroke-width="2.5" /><path d="M570 88 L574.8 78.1 L565.2 78.1 Z" fill="#8c2828"/>
+<text x="585" y="55" text-anchor="start" fill="#8c2828" font-size="15" font-weight="400" >cut too deep here</text>
+<text x="570" y="205" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >Taped at the ends</text>
+<text x="570" y="226" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >the middle lifts</text>
+</svg>

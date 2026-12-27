@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Draft lets a part slide out; an undercut locks it</title>
+<rect width="760" height="260" fill="#fff"/>
+<path d="M40 70 H100 V170 H180 V70 H240 V200 H40 Z" fill="#cfe3ea" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M100 60 H180 V170 H100 Z" fill="#e3c999" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<line x1="140" y1="55" x2="140.0" y2="26.0" stroke="#222" stroke-width="2.5" /><path d="M140 20 L135.2 29.9 L144.8 29.9 Z" fill="#222"/>
+<text x="140" y="230" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >No draft</text>
+<text x="140" y="250" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >sticks along the walls</text>
+<path d="M280 70 H330 L346 170 H414 L430 70 H480 V200 H280 Z" fill="#cfe3ea" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M328 60 H432 L414 170 H346 Z" fill="#e3c999" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<line x1="380" y1="55" x2="380.0" y2="26.0" stroke="#1c6b3a" stroke-width="2.5" /><path d="M380 20 L375.2 29.9 L384.8 29.9 Z" fill="#1c6b3a"/>
+<text x="380" y="230" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="700" >Draft</text>
+<text x="380" y="250" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >free as soon as it moves</text>
+<path d="M520 70 H580 V110 H555 V145 H580 V170 H660 V145 H685 V110 H660 V70 H720 V200 H520 Z" fill="#cfe3ea" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M580 60 H660 V110 H685 V145 H660 V170 H580 V145 H555 V110 H580 Z" fill="#e3c999" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<line x1="610" y1="25" x2="630" y2="45" stroke="#8c2828" stroke-width="3" />
+<line x1="630" y1="25" x2="610" y2="45" stroke="#8c2828" stroke-width="3" />
+<text x="620" y="230" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >Undercut</text>
+<text x="620" y="250" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >flexible mold, or more pieces</text>
+</svg>

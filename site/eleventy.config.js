@@ -8,18 +8,10 @@ function courseRel(inputPath) {
 
 function permalinkFor(rel) {
   if (rel === "course/index.md") return "/";
-  if (rel === "course/references.md") return "/references/";
-  if (rel === "course/weeks/index.md") return "/weeks/";
   const week = rel.match(/^course\/weeks\/(\d{2})-/);
   if (week) return `/weeks/${week[1]}/`;
-  if (rel.startsWith("course/processes/")) {
-    return `/processes/${path.basename(rel, ".md")}/`;
-  }
-  if (rel.startsWith("course/tools/")) {
-    return `/tools/${path.basename(rel, ".md")}/`;
-  }
   if (rel.startsWith("course/")) {
-    return `/${rel.slice("course/".length).replace(/\.md$/, "")}/`;
+    return `/${rel.slice("course/".length).replace(/(\/index)?\.md$/, "")}/`;
   }
   return;
 }
@@ -30,6 +22,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.ignores.add("site/_site/**");
   eleventyConfig.ignores.add("README.md");
   eleventyConfig.ignores.add("AGENTS.md");
+  eleventyConfig.ignores.add("LICENSE.md");
   eleventyConfig.ignores.add(".github/**");
   eleventyConfig.ignores.add(".cursor/**");
   eleventyConfig.ignores.add("design/**");
@@ -41,6 +34,8 @@ module.exports = function (eleventyConfig) {
 
   eleventyConfig.addPassthroughCopy({
     "site/assets": "assets",
+    "course/processes/figures": "processes/figures",
+    "course/handbooks/figures": "handbooks/figures",
   });
 
   eleventyConfig.addCollection("weeks", (collectionApi) =>
@@ -48,6 +43,14 @@ module.exports = function (eleventyConfig) {
       .getFilteredByGlob("./course/weeks/!(index).md")
       .sort((a, b) => (a.data.week || 0) - (b.data.week || 0))
   );
+
+  for (const section of ["processes", "handbooks", "topics"]) {
+    eleventyConfig.addCollection(section, (collectionApi) =>
+      collectionApi
+        .getFilteredByGlob(`./course/${section}/!(index).md`)
+        .sort((a, b) => (a.data.order || 0) - (b.data.order || 0))
+    );
+  }
 
   eleventyConfig.addCollection("course", (collectionApi) =>
     collectionApi
@@ -70,7 +73,7 @@ module.exports = function (eleventyConfig) {
       html: true,
       linkify: true,
       typographer: true,
-    })
+    }).use(require("./markdown.js"))
   );
 
   const pathPrefix = "/almost-open/";
@@ -89,6 +92,16 @@ module.exports = function (eleventyConfig) {
         return `href="${urlFilter(permalink)}${hash || ""}"`;
       }
     );
+  });
+
+  // Figures are linked relative to the Markdown file, so they also show on GitHub.
+  eleventyConfig.addTransform("figure-links", function (content) {
+    if (!this.page?.outputPath?.endsWith(".html")) return content;
+    const urlFilter = eleventyConfig.getFilter("url");
+    return content.replace(/<img src="(figures\/[^"]+)"/g, (match, src) => {
+      const rel = courseRel(path.resolve(path.dirname(this.page.inputPath), src));
+      return `<img src="${urlFilter(`/${rel.slice("course/".length)}`)}"`;
+    });
   });
 
   return {

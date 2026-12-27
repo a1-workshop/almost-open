@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" width="760" height="370" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Parts of a two-part mold, in section</title>
+<rect width="760" height="370" fill="#fff"/>
+<path d="M150 60 H340 V340 H150 Z" fill="#cfe3ea" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M340 340 V60 H530 V340 Z" fill="#cfe3ea" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M326 60 H354 V130 C420 130 450 170 450 215 C450 270 400 300 340 300 C280 300 230 270 230 215 C230 170 262 130 326 130 Z" fill="#e3c999" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M280 60 H291 V146 H280 Z" fill="#e3c999" stroke="#222" stroke-width="1.5" stroke-linejoin="round" />
+<rect x="150" y="60" width="190" height="280" fill="none" stroke="#222" stroke-width="2" />
+<line x1="340" y1="300" x2="340" y2="340" stroke="#8c2828" stroke-width="3" />
+<line x1="340" y1="60" x2="340" y2="300" stroke="#8c2828" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="190" cy="305" r="12" fill="#fff" stroke="#222" stroke-width="2" />
+<circle cx="490" cy="305" r="12" fill="#fff" stroke="#222" stroke-width="2" />
+<circle cx="190" cy="95" r="12" fill="#fff" stroke="#222" stroke-width="2" />
+<circle cx="490" cy="95" r="12" fill="#fff" stroke="#222" stroke-width="2" />
+<text x="340" y="220" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >part</text>
+<line x1="350" y1="50" x2="400" y2="30" stroke="#222" stroke-width="2" />
+<text x="405" y="34" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Sprue: material goes in</text>
+<line x1="285" y1="58" x2="255" y2="30" stroke="#222" stroke-width="2" />
+<text x="250" y="34" text-anchor="end" fill="#222" font-size="15" font-weight="400" >Vent: air comes out</text>
+<line x1="342" y1="325" x2="570" y2="340" stroke="#8c2828" stroke-width="2" />
+<text x="575" y="345" text-anchor="start" fill="#8c2828" font-size="15" font-weight="400" >Parting line</text>
+<line x1="502" y1="300" x2="570" y2="280" stroke="#222" stroke-width="2" />
+<text x="575" y="285" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Registration pins</text>
+<line x1="445" y1="190" x2="570" y2="190" stroke="#222" stroke-width="2" />
+<text x="575" y="195" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Draft: sloped sides</text>
+</svg>

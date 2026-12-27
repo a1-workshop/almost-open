@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Put the capacitor beside the chip</title>
+<rect width="760" height="240" fill="#fff"/>
+<rect x="50" y="50" width="290" height="120" fill="#dcebdf" stroke="#222" stroke-width="2" />
+<rect x="130" y="80" width="70" height="60" fill="#333" stroke="#222" stroke-width="2" />
+<text x="165" y="115" text-anchor="middle" fill="#fff" font-size="15" font-weight="400" >chip</text>
+<line x1="200" y1="95" x2="300" y2="95" stroke="#d08a4e" stroke-width="5" />
+<line x1="200" y1="125" x2="300" y2="125" stroke="#d08a4e" stroke-width="5" />
+<rect x="294" y="92" width="16" height="36" fill="#e3c999" stroke="#222" stroke-width="2" />
+<text x="190" y="200" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >Far away</text>
+<text x="190" y="221" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >long traces slow the current</text>
+<rect x="430" y="50" width="290" height="120" fill="#dcebdf" stroke="#222" stroke-width="2" />
+<rect x="510" y="80" width="70" height="60" fill="#333" stroke="#222" stroke-width="2" />
+<text x="545" y="115" text-anchor="middle" fill="#fff" font-size="15" font-weight="400" >chip</text>
+<line x1="580" y1="95" x2="622" y2="95" stroke="#d08a4e" stroke-width="5" />
+<line x1="580" y1="125" x2="622" y2="125" stroke="#d08a4e" stroke-width="5" />
+<rect x="616" y="92" width="16" height="36" fill="#e3c999" stroke="#222" stroke-width="2" />
+<text x="570" y="200" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="700" >Close</text>
+<text x="570" y="221" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >short path at both ends</text>
+<text x="380" y="30" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Small capacitor across the chip’s supply pins</text>
+</svg>

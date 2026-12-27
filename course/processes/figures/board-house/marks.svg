@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="760" height="280" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Useful silkscreen</title>
+<rect width="760" height="280" fill="#fff"/>
+<rect x="200" y="40" width="360" height="190" fill="#7fae8a" stroke="#222" stroke-width="2" rx="10"/>
+<circle cx="222" cy="62" r="9" fill="#fff" stroke="#222" stroke-width="2" />
+<circle cx="538" cy="62" r="9" fill="#fff" stroke="#222" stroke-width="2" />
+<circle cx="222" cy="208" r="9" fill="#fff" stroke="#222" stroke-width="2" />
+<circle cx="538" cy="208" r="9" fill="#fff" stroke="#222" stroke-width="2" />
+<rect x="330" y="100" width="90" height="70" fill="#333" stroke="#222" stroke-width="2" />
+<circle cx="342" cy="112" r="4" fill="#fff" stroke="#fff" stroke-width="2" />
+<circle cx="262" cy="95" r="6" fill="#fff" stroke="#d08a4e" stroke-width="3" />
+<circle cx="262" cy="117" r="6" fill="#fff" stroke="#d08a4e" stroke-width="3" />
+<circle cx="262" cy="139" r="6" fill="#fff" stroke="#d08a4e" stroke-width="3" />
+<circle cx="262" cy="161" r="6" fill="#fff" stroke="#d08a4e" stroke-width="3" />
+<text x="276" y="100" text-anchor="start" fill="#fff" font-size="12" font-weight="400" >3V3</text>
+<text x="276" y="122" text-anchor="start" fill="#fff" font-size="12" font-weight="400" >GND</text>
+<text x="276" y="144" text-anchor="start" fill="#fff" font-size="12" font-weight="400" >TX</text>
+<text x="276" y="166" text-anchor="start" fill="#fff" font-size="12" font-weight="400" >RX</text>
+<text x="470" y="215" text-anchor="middle" fill="#fff" font-size="13" font-weight="400" >v1.2 2026-12</text>
+<rect x="470" y="95" width="40" height="18" fill="#eee" stroke="#222" stroke-width="2" />
+<line x1="500" y1="95" x2="500" y2="113" stroke="#222" stroke-width="4" />
+<text x="490" y="132" text-anchor="middle" fill="#fff" font-size="12" font-weight="400" >D1</text>
+<line x1="342" y1="112" x2="342" y2="28" stroke="#222" stroke-width="2" />
+<text x="342" y="22" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Pin 1</text>
+<line x1="262" y1="117" x2="150" y2="130" stroke="#222" stroke-width="2" />
+<text x="145" y="135" text-anchor="end" fill="#222" font-size="15" font-weight="400" >Pin names</text>
+<line x1="500" y1="95" x2="590" y2="60" stroke="#222" stroke-width="2" />
+<text x="595" y="64" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Diode stripe</text>
+<line x1="470" y1="220" x2="470" y2="248" stroke="#222" stroke-width="2" />
+<text x="470" y="264" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Version, date</text>
+<line x1="538" y1="62" x2="590" y2="28" stroke="#222" stroke-width="2" />
+<text x="595" y="32" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Mounting hole</text>
+</svg>

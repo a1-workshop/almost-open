@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>A sketch without constraints, and one that cannot move</title>
+<rect width="760" height="260" fill="#fff"/>
+<path d="M60 170 L75 75 L270 60 L290 185 Z" fill="#fbe9e9" stroke="#8c2828" stroke-width="2.5" stroke-linejoin="round" />
+<circle cx="60" cy="170" r="5" fill="#fff" stroke="#8c2828" stroke-width="2" />
+<circle cx="75" cy="75" r="5" fill="#fff" stroke="#8c2828" stroke-width="2" />
+<circle cx="270" cy="60" r="5" fill="#fff" stroke="#8c2828" stroke-width="2" />
+<circle cx="290" cy="185" r="5" fill="#fff" stroke="#8c2828" stroke-width="2" />
+<text x="175" y="225" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >Loose</text>
+<text x="175" y="246" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >any corner can move</text>
+<rect x="450" y="70" width="210" height="100" fill="#eaf5ee" stroke="#1c6b3a" stroke-width="2.5" />
+<circle cx="450" cy="70" r="5" fill="#fff" stroke="#1c6b3a" stroke-width="2" />
+<circle cx="660" cy="70" r="5" fill="#fff" stroke="#1c6b3a" stroke-width="2" />
+<circle cx="660" cy="170" r="5" fill="#fff" stroke="#1c6b3a" stroke-width="2" />
+<circle cx="450" cy="170" r="5" fill="#fff" stroke="#1c6b3a" stroke-width="2" />
+<text x="555" y="62" text-anchor="middle" fill="#222" font-size="13" font-weight="400" >horizontal</text>
+<text x="440" y="125" text-anchor="end" fill="#222" font-size="13" font-weight="400" >vertical</text>
+<line x1="450" y1="185" x2="660" y2="185" stroke="#28466e" stroke-width="1.8" /><line x1="450" y1="179" x2="450" y2="191" stroke="#28466e" stroke-width="2" /><line x1="660" y1="179" x2="660" y2="191" stroke="#28466e" stroke-width="2" /><text x="555.0" y="205" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >60 mm</text>
+<line x1="680" y1="70" x2="680" y2="170" stroke="#28466e" stroke-width="2" />
+<line x1="674" y1="70" x2="686" y2="70" stroke="#28466e" stroke-width="2" />
+<line x1="674" y1="170" x2="686" y2="170" stroke="#28466e" stroke-width="2" />
+<text x="690" y="125" text-anchor="start" fill="#28466e" font-size="15" font-weight="400" >30 mm</text>
+<circle cx="450" cy="170" r="9" fill="none" stroke="#222" stroke-width="2" />
+<text x="438" y="192" text-anchor="end" fill="#222" font-size="13" font-weight="400" >origin</text>
+<text x="555" y="235" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="700" >Fully constrained</text>
+<text x="555" y="254" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >moves only when a value changes</text>
+</svg>

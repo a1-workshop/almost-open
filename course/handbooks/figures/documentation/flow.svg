@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" width="760" height="210" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Where a change lives, from your folder to the public page</title>
+<rect width="760" height="210" fill="#fff"/>
+<rect x="20" y="60" width="150" height="70" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="95.0" y="91.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Working folder</text><text x="95.0" y="109.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >files you edit</text>
+<rect x="215" y="60" width="150" height="70" fill="#fff6cf" stroke="#222" stroke-width="2" rx="5"/><text x="290.0" y="91.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Staged</text><text x="290.0" y="109.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >chosen for the next</text>
+<rect x="410" y="60" width="150" height="70" fill="#eaf5ee" stroke="#222" stroke-width="2" rx="5"/><text x="485.0" y="91.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Commit</text><text x="485.0" y="109.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >saved in history</text>
+<rect x="605" y="60" width="140" height="70" fill="#e6edf5" stroke="#222" stroke-width="2" rx="5"/><text x="675.0" y="91.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Remote</text><text x="675.0" y="109.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >public copy</text>
+<line x1="171" y1="95" x2="208.0" y2="95.0" stroke="#222" stroke-width="2.5" /><path d="M214 95 L204.1 90.2 L204.1 99.8 Z" fill="#222"/>
+<line x1="366" y1="95" x2="403.0" y2="95.0" stroke="#222" stroke-width="2.5" /><path d="M409 95 L399.1 90.2 L399.1 99.8 Z" fill="#222"/>
+<line x1="561" y1="95" x2="598.0" y2="95.0" stroke="#222" stroke-width="2.5" /><path d="M604 95 L594.1 90.2 L594.1 99.8 Z" fill="#222"/>
+<text x="192" y="45" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >git add</text>
+<text x="388" y="45" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >git commit</text>
+<text x="582" y="45" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >git push</text>
+<text x="290" y="165" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >Check here: git diff --staged</text>
+<text x="675" y="165" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400" >Hard to take back</text>
+<text x="675" y="184" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400" >from here on</text>
+</svg>

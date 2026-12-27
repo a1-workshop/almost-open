@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Soldering a two-pad surface-mount part</title>
+<rect width="760" height="260" fill="#fff"/>
+<rect x="45" y="150" width="170" height="24" fill="#7fae8a" stroke="#222" stroke-width="2" />
+<rect x="70" y="142" width="40" height="8" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<rect x="150" y="142" width="40" height="8" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<path d="M72 142 Q90 122 108 142 Z" fill="#dfe3e6" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<text x="130" y="205" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >1. Tin one pad</text>
+<text x="130" y="226" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >a little solder</text>
+<text x="130" y="244" text-anchor="middle" fill="#222" font-size="15" font-weight="400" ></text>
+<rect x="295" y="150" width="170" height="24" fill="#7fae8a" stroke="#222" stroke-width="2" />
+<rect x="320" y="142" width="40" height="8" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<rect x="400" y="142" width="40" height="8" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<rect x="338" y="112" width="84" height="30" fill="#444" stroke="#222" stroke-width="2" />
+<rect x="338" y="112" width="14" height="30" fill="#dfe3e6" stroke="#222" stroke-width="2" />
+<rect x="408" y="112" width="14" height="30" fill="#dfe3e6" stroke="#222" stroke-width="2" />
+<path d="M320 142 Q334 138 338 116 V142 Z" fill="#dfe3e6" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M374 112 L364 50 M386 112 L396 50" fill="none" stroke="#28466e" stroke-width="4" stroke-linejoin="round" />
+<text x="380" y="205" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >2. Tack</text>
+<text x="380" y="226" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >hold with tweezers,</text>
+<text x="380" y="244" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >melt that pad</text>
+<rect x="545" y="150" width="170" height="24" fill="#7fae8a" stroke="#222" stroke-width="2" />
+<rect x="570" y="142" width="40" height="8" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<rect x="650" y="142" width="40" height="8" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<rect x="588" y="112" width="84" height="30" fill="#444" stroke="#222" stroke-width="2" />
+<rect x="588" y="112" width="14" height="30" fill="#dfe3e6" stroke="#222" stroke-width="2" />
+<rect x="658" y="112" width="14" height="30" fill="#dfe3e6" stroke="#222" stroke-width="2" />
+<path d="M570 142 Q584 138 588 116 V142 Z" fill="#dfe3e6" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M690 142 Q676 138 672 116 V142 Z" fill="#dfe3e6" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<text x="630" y="205" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >3. Solder the rest</text>
+<text x="630" y="226" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >other side, then</text>
+<text x="630" y="244" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >redo the first</text>
+</svg>

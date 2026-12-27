@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Fix the wire so that a pull never reaches the joint</title>
+<rect width="760" height="220" fill="#fff"/>
+<rect x="40" y="120" width="280" height="16" fill="#7fae8a" stroke="#222" stroke-width="2" />
+<path d="M120 120 Q135 95 150 120 Z" fill="#dfe3e6" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M135 108 C160 60 240 60 330 60" fill="none" stroke="#8c2828" stroke-width="4" stroke-linejoin="round" />
+<line x1="335" y1="60" x2="359.0" y2="60.0" stroke="#8c2828" stroke-width="2.5" /><path d="M365 60 L355.1 55.2 L355.1 64.8 Z" fill="#8c2828"/>
+<text x="180" y="175" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >Loose</text>
+<text x="180" y="196" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >the pull breaks the joint</text>
+<rect x="420" y="120" width="280" height="16" fill="#7fae8a" stroke="#222" stroke-width="2" />
+<path d="M470 120 Q485 95 500 120 Z" fill="#dfe3e6" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M485 108 C500 70 540 75 560 105 C575 118 600 112 620 108 C650 100 680 80 705 60" fill="none" stroke="#28466e" stroke-width="4" stroke-linejoin="round" />
+<rect x="596" y="100" width="14" height="38" fill="#222" stroke="#222" stroke-width="2" />
+<line x1="705" y1="60" x2="725.1" y2="45.5" stroke="#28466e" stroke-width="2.5" /><path d="M730 42 L719.2 43.9 L724.8 51.7 Z" fill="#28466e"/>
+<text x="520" y="60" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >slack</text>
+<line x1="603" y1="100" x2="603" y2="72" stroke="#222" stroke-width="2" />
+<text x="603" y="64" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >tie</text>
+<text x="560" y="175" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="700" >Fixed</text>
+<text x="560" y="196" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >the tie takes the pull</text>
+</svg>

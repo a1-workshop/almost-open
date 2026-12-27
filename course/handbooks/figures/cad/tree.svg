@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Features attached to faces break; features attached to planes survive</title>
+<rect width="760" height="290" fill="#fff"/>
+<rect x="130" y="40" width="130" height="40" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="195.0" y="65.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Base plane</text>
+<rect x="130" y="110" width="130" height="40" fill="#f2e4c6" stroke="#222" stroke-width="2" rx="5"/><text x="195.0" y="135.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Block</text>
+<rect x="130" y="180" width="130" height="40" fill="#f2e4c6" stroke="#222" stroke-width="2" rx="5"/><text x="195.0" y="205.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Boss on a face</text>
+<line x1="195" y1="81" x2="195.0" y2="103.0" stroke="#222" stroke-width="2.5" /><path d="M195 109 L199.8 99.1 L190.2 99.1 Z" fill="#222"/>
+<line x1="195" y1="151" x2="195.0" y2="173.0" stroke="#222" stroke-width="2.5" /><path d="M195 179 L199.8 169.1 L190.2 169.1 Z" fill="#222"/>
+<text x="275" y="170" text-anchor="start" fill="#8c2828" font-size="15" font-weight="400" >change the block,</text>
+<text x="275" y="190" text-anchor="start" fill="#8c2828" font-size="15" font-weight="400" >lose the boss</text>
+<text x="195" y="255" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >A chain</text>
+<rect x="545" y="40" width="130" height="40" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="610.0" y="65.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Base plane</text>
+<rect x="465" y="125" width="130" height="40" fill="#f2e4c6" stroke="#222" stroke-width="2" rx="5"/><text x="530.0" y="150.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Block</text>
+<rect x="625" y="125" width="130" height="40" fill="#f2e4c6" stroke="#222" stroke-width="2" rx="5"/><text x="690.0" y="150.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Boss</text>
+<line x1="585" y1="81" x2="544.3" y2="119.9" stroke="#222" stroke-width="2.5" /><path d="M540 124 L550.5 120.6 L543.9 113.7 Z" fill="#222"/>
+<line x1="635" y1="81" x2="675.7" y2="119.9" stroke="#222" stroke-width="2.5" /><path d="M680 124 L676.1 113.7 L669.5 120.6 Z" fill="#222"/>
+<rect x="520" y="195" width="180" height="34" fill="#f5f8ff" stroke="#222" stroke-width="2" rx="5"/><text x="610.0" y="217.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >values from one table</text>
+<line x1="560" y1="194" x2="543.5" y2="170.9" stroke="#28466e" stroke-width="2.5" /><path d="M540 166 L541.9 176.8 L549.7 171.3 Z" fill="#28466e"/>
+<line x1="660" y1="194" x2="676.5" y2="170.9" stroke="#28466e" stroke-width="2.5" /><path d="M680 166 L670.3 171.3 L678.1 176.8 Z" fill="#28466e"/>
+<text x="610" y="255" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="700" >Side by side</text>
+<text x="610" y="276" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >each can change alone</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190" width="760" height="190" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Add one thing, test, then add the next</title>
+<rect width="760" height="190" fill="#fff"/>
+<rect x="8" y="45" width="112" height="64" fill="#fff6cf" stroke="#222" stroke-width="2" rx="5"/><text x="64.0" y="73.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Supply</text><text x="64.0" y="91.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >volts right</text>
+<rect x="134" y="45" width="112" height="64" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="190.0" y="73.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Controller</text><text x="190.0" y="91.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >blinks</text>
+<rect x="260" y="45" width="112" height="64" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="316.0" y="73.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Inputs</text><text x="316.0" y="91.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >one by one</text>
+<rect x="386" y="45" width="112" height="64" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="442.0" y="73.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Outputs</text><text x="442.0" y="91.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >one by one</text>
+<rect x="512" y="45" width="112" height="64" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="568.0" y="73.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >All at once</text><text x="568.0" y="91.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >worst load</text>
+<rect x="638" y="45" width="112" height="64" fill="#eaf5ee" stroke="#222" stroke-width="2" rx="5"/><text x="694.0" y="73.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Closed up</text><text x="694.0" y="91.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >run it long</text>
+<line x1="121" y1="77" x2="127.0" y2="77.0" stroke="#222" stroke-width="2.5" /><path d="M133 77 L123.1 72.2 L123.1 81.8 Z" fill="#222"/>
+<line x1="247" y1="77" x2="253.0" y2="77.0" stroke="#222" stroke-width="2.5" /><path d="M259 77 L249.1 72.2 L249.1 81.8 Z" fill="#222"/>
+<line x1="373" y1="77" x2="379.0" y2="77.0" stroke="#222" stroke-width="2.5" /><path d="M385 77 L375.1 72.2 L375.1 81.8 Z" fill="#222"/>
+<line x1="499" y1="77" x2="505.0" y2="77.0" stroke="#222" stroke-width="2.5" /><path d="M511 77 L501.1 72.2 L501.1 81.8 Z" fill="#222"/>
+<line x1="625" y1="77" x2="631.0" y2="77.0" stroke="#222" stroke-width="2.5" /><path d="M637 77 L627.1 72.2 L627.1 81.8 Z" fill="#222"/>
+<text x="380" y="150" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >When something stops working, the cause is almost always the last thing you added</text>
+</svg>

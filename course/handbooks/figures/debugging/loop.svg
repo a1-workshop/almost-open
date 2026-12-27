@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" width="760" height="200" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>One round of debugging</title>
+<rect width="760" height="200" fill="#fff"/>
+<rect x="12" y="45" width="134" height="64" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="79.0" y="73.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >See it</text><text x="79.0" y="91.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >make it repeat</text>
+<rect x="162" y="45" width="134" height="64" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="229.0" y="73.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Guess</text><text x="229.0" y="91.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >one cause</text>
+<rect x="312" y="45" width="134" height="64" fill="#fff6cf" stroke="#222" stroke-width="2" rx="5"/><text x="379.0" y="73.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Predict</text><text x="379.0" y="91.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >what a test shows</text>
+<rect x="462" y="45" width="134" height="64" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="529.0" y="73.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Test</text><text x="529.0" y="91.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >change one thing</text>
+<rect x="612" y="45" width="134" height="64" fill="#eaf5ee" stroke="#222" stroke-width="2" rx="5"/><text x="679.0" y="73.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Write it down</text><text x="679.0" y="91.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >either way</text>
+<line x1="147" y1="77" x2="155.0" y2="77.0" stroke="#222" stroke-width="2.5" /><path d="M161 77 L151.1 72.2 L151.1 81.8 Z" fill="#222"/>
+<line x1="297" y1="77" x2="305.0" y2="77.0" stroke="#222" stroke-width="2.5" /><path d="M311 77 L301.1 72.2 L301.1 81.8 Z" fill="#222"/>
+<line x1="447" y1="77" x2="455.0" y2="77.0" stroke="#222" stroke-width="2.5" /><path d="M461 77 L451.1 72.2 L451.1 81.8 Z" fill="#222"/>
+<line x1="597" y1="77" x2="605.0" y2="77.0" stroke="#222" stroke-width="2.5" /><path d="M611 77 L601.1 72.2 L601.1 81.8 Z" fill="#222"/>
+<path d="M679 111 V155 H229 V120" fill="none" stroke="#28466e" stroke-width="2" stroke-linejoin="round" />
+<line x1="229" y1="130" x2="229.0" y2="117.0" stroke="#28466e" stroke-width="2.5" /><path d="M229 111 L224.2 120.9 L233.8 120.9 Z" fill="#28466e"/>
+<text x="454" y="175" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >not it: next guess</text>
+</svg>

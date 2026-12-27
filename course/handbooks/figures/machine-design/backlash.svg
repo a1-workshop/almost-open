@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Backlash is motion lost at each change of direction</title>
+<rect width="760" height="250" fill="#fff"/>
+<path d="M80 150 V110 H115 V70 H155 V110 H225 V70 H265 V110 H300 V150 Z" fill="#d5dde5" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M178 106 V60 H224 V106 Z" fill="#e3c999" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<line x1="150" y1="40" x2="224.0" y2="40.0" stroke="#28466e" stroke-width="2.5" /><path d="M230 40 L220.1 35.2 L220.1 44.8 Z" fill="#28466e"/>
+<text x="190" y="185" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Pushing right</text>
+<text x="190" y="206" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >touches on the right</text>
+<path d="M460 150 V110 H495 V70 H535 V110 H605 V70 H645 V110 H680 V150 Z" fill="#d5dde5" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M536 106 V60 H582 V106 Z" fill="#e3c999" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<line x1="610" y1="40" x2="536.0" y2="40.0" stroke="#28466e" stroke-width="2.5" /><path d="M530 40 L539.9 44.8 L539.9 35.2 Z" fill="#28466e"/>
+<text x="570" y="185" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Now pushing left</text>
+<text x="570" y="206" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >crosses the gap before it pushes</text>
+<text x="380" y="240" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >Measure it at the tool with a dial indicator, not at the motor</text>
+</svg>

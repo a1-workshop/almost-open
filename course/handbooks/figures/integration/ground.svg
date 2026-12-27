@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Shared ground wire, and grounds joined at one point</title>
+<rect width="760" height="250" fill="#fff"/>
+<rect x="135" y="30" width="90" height="44" fill="#eaf5ee" stroke="#222" stroke-width="2" rx="5"/><text x="180.0" y="57.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Sensor</text><rect x="265" y="30" width="90" height="44" fill="#e3c999" stroke="#222" stroke-width="2" rx="5"/><text x="310.0" y="57.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Motor</text><rect x="15" y="130" width="90" height="50" fill="#fff6cf" stroke="#222" stroke-width="2" rx="5"/><text x="60.0" y="160.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Supply</text>
+<rect x="515" y="30" width="90" height="44" fill="#eaf5ee" stroke="#222" stroke-width="2" rx="5"/><text x="560.0" y="57.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Sensor</text><rect x="645" y="30" width="90" height="44" fill="#e3c999" stroke="#222" stroke-width="2" rx="5"/><text x="690.0" y="57.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Motor</text><rect x="395" y="130" width="90" height="50" fill="#fff6cf" stroke="#222" stroke-width="2" rx="5"/><text x="440.0" y="160.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Supply</text>
+<path d="M180 75 V155 H106" fill="none" stroke="#8c2828" stroke-width="5" stroke-linejoin="round" />
+<path d="M310 75 V155 H180" fill="none" stroke="#8c2828" stroke-width="5" stroke-linejoin="round" />
+<text x="215" y="180" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400" >one wire for both</text>
+<text x="190" y="220" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >Shared</text>
+<text x="190" y="241" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >motor current shifts the sensor</text>
+<path d="M560 75 V142 H486" fill="none" stroke="#28466e" stroke-width="2.5" stroke-linejoin="round" />
+<path d="M690 75 V168 H486" fill="none" stroke="#8c2828" stroke-width="5" stroke-linejoin="round" />
+<text x="610" y="192" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="400" >two wires, one meeting point</text>
+<text x="590" y="220" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="700" >Joined at the supply</text>
+<text x="590" y="241" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >the sensor stays steady</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Clearance ladder with engraved sizes</title>
+<rect width="760" height="300" fill="#fff"/>
+<path d="M50 60 H710 V190 H651.0 V120 H615.0 V190 H522.0 V120 H490.0 V190 H393.0 V120 H365.0 V190 H264.0 V120 H240.0 V190 H135.0 V120 H115.0 V190 H50 Z" fill="#e3c999" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<text x="125" y="100" text-anchor="middle" fill="#222" font-size="15" font-weight="400">2.65</text>
+<text x="252" y="100" text-anchor="middle" fill="#222" font-size="15" font-weight="400">2.70</text>
+<text x="379" y="100" text-anchor="middle" fill="#222" font-size="15" font-weight="400">2.75</text>
+<text x="506" y="100" text-anchor="middle" fill="#222" font-size="15" font-weight="400">2.80</text>
+<text x="633" y="100" text-anchor="middle" fill="#222" font-size="15" font-weight="400">2.85</text>
+<text x="125" y="220" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400">too tight</text>
+<text x="379" y="220" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="700">holds firmly</text>
+<text x="633" y="220" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400">falls out</text>
+<text x="380" y="35" text-anchor="middle" fill="#222" font-size="15" font-weight="400">Drawn slot widths in mm for a 3.00 mm sheet and 0.25 mm kerf (example)</text>
+<rect x="366" y="235" width="26" height="48" fill="#e3c999" stroke="#222" stroke-width="2" />
+<text x="400" y="265" text-anchor="start" fill="#222" font-size="15" font-weight="400">test strip cut from the same sheet</text>
+</svg>

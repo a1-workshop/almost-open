@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 235" width="760" height="235" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Cut depth: too shallow, right, too deep</title>
+<rect width="760" height="235" fill="#fff"/>
+<rect x="30" y="110" width="200" height="50" fill="#c9b27c" stroke="#222" stroke-width="2" />
+<rect x="30" y="96" width="200" height="14" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<path d="M116 94 V104 H144 V94" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<line x1="117" y1="95" x2="143" y2="95" stroke="#fff" stroke-width="5" />
+<text x="130" y="195" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >Too shallow</text>
+<text x="130" y="216" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >copper joins the traces</text>
+<rect x="280" y="110" width="200" height="50" fill="#c9b27c" stroke="#222" stroke-width="2" />
+<rect x="280" y="96" width="200" height="14" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<path d="M366 94 V117 H394 V94" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<line x1="367" y1="95" x2="393" y2="95" stroke="#fff" stroke-width="5" />
+<text x="380" y="195" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="700" >Right</text>
+<text x="380" y="216" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >just into the board</text>
+<rect x="530" y="110" width="200" height="50" fill="#c9b27c" stroke="#222" stroke-width="2" />
+<rect x="530" y="96" width="200" height="14" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<path d="M616 94 V150 H644 V94" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<line x1="617" y1="95" x2="643" y2="95" stroke="#fff" stroke-width="5" />
+<text x="630" y="195" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >Too deep</text>
+<text x="630" y="216" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >weak board, worn or broken tool</text>
+<text x="380" y="40" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Copper on a common board is about 0.035 mm thick</text>
+</svg>

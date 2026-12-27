@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="760" height="350" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Parts of an FDM printer</title>
+<rect width="760" height="350" fill="#fff"/>
+<rect x="180" y="40" width="30" height="260" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<rect x="530" y="40" width="30" height="260" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<rect x="180" y="40" width="380" height="24" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<rect x="160" y="300" width="420" height="24" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<rect x="230" y="262" width="280" height="16" fill="#aeb6bd" stroke="#222" stroke-width="2" />
+<rect x="300" y="232" width="90" height="30" fill="#e3c999" stroke="#222" stroke-width="2" />
+<rect x="210" y="130" width="320" height="12" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<rect x="330" y="110" width="70" height="50" fill="#fff" stroke="#222" stroke-width="2" />
+<rect x="343" y="160" width="44" height="22" fill="#8c2828" stroke="#222" stroke-width="2" />
+<path d="M353 182 H377 L368 226 H362 Z" fill="#aeb6bd" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M365 110 C365 60 470 20 600 80" fill="none" stroke="#a98548" stroke-width="4" stroke-linejoin="round" />
+<circle cx="630" cy="110" r="34" fill="#e3c999" stroke="#222" stroke-width="2" />
+<circle cx="630" cy="110" r="12" fill="#fff" stroke="#222" stroke-width="2" />
+<line x1="140" y1="136" x2="210" y2="136" stroke="#222" stroke-width="2" />
+<text x="135" y="141" text-anchor="end" fill="#222" font-size="15" font-weight="400" >Gantry</text>
+<line x1="140" y1="247" x2="300" y2="247" stroke="#222" stroke-width="2" />
+<text x="135" y="252" text-anchor="end" fill="#222" font-size="15" font-weight="400" >Part</text>
+<line x1="140" y1="270" x2="230" y2="270" stroke="#222" stroke-width="2" />
+<text x="135" y="275" text-anchor="end" fill="#222" font-size="15" font-weight="400" >Heated bed</text>
+<line x1="400" y1="125" x2="600" y2="175" stroke="#222" stroke-width="2" />
+<text x="605" y="180" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Extruder</text>
+<line x1="387" y1="171" x2="600" y2="212" stroke="#222" stroke-width="2" />
+<text x="605" y="217" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Heater</text>
+<line x1="370" y1="212" x2="600" y2="247" stroke="#222" stroke-width="2" />
+<text x="605" y="252" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Nozzle</text>
+<text x="675" y="115" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Filament</text>
+</svg>

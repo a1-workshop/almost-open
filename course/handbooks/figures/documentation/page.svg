@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 345" width="760" height="345" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>The parts of a page that someone else can use</title>
+<rect width="760" height="345" fill="#fff"/>
+<rect x="130" y="20" width="500" height="44" fill="#f5f8ff" stroke="#222" stroke-width="1.5" rx="4"/>
+<text x="380" y="39" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >What it is, in one sentence</text>
+<text x="380" y="57" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >and a photo of it working</text>
+<rect x="130" y="72" width="500" height="44" fill="#fff" stroke="#222" stroke-width="1.5" rx="4"/>
+<text x="380" y="91" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >How it was made</text>
+<text x="380" y="109" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >steps, settings, machine and material</text>
+<rect x="130" y="124" width="500" height="44" fill="#f5f8ff" stroke="#222" stroke-width="1.5" rx="4"/>
+<text x="380" y="143" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >What was measured</text>
+<text x="380" y="161" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >a table with units</text>
+<rect x="130" y="176" width="500" height="44" fill="#fff" stroke="#222" stroke-width="1.5" rx="4"/>
+<text x="380" y="195" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >What went wrong</text>
+<text x="380" y="213" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >symptom, cause, fix</text>
+<rect x="130" y="228" width="500" height="44" fill="#f5f8ff" stroke="#222" stroke-width="1.5" rx="4"/>
+<text x="380" y="247" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Files</text>
+<text x="380" y="265" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >the ones you edit, and the ones you exported</text>
+<rect x="130" y="280" width="500" height="44" fill="#fff" stroke="#222" stroke-width="1.5" rx="4"/>
+<text x="380" y="299" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Sources and license</text>
+<text x="380" y="317" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >people, pages, AI help</text>
+</svg>

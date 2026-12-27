@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 245" width="760" height="245" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Engrave, then inside cuts, then outline</title>
+<rect width="760" height="245" fill="#fff"/>
+<text x="380" y="32" text-anchor="middle" fill="#222" font-size="15" font-weight="400">Red shows what the laser does at each stage</text>
+<rect x="40" y="60" width="190" height="130" fill="#e3c999" stroke="#222" stroke-width="2" />
+<path d="M95 160 L135 90 L175 160 Z" fill="none" stroke="#8c2828" stroke-width="4" stroke-linejoin="round" />
+<circle cx="68" cy="88" r="11" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<circle cx="202" cy="88" r="11" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<rect x="40" y="60" width="190" height="130" fill="none" stroke="#999" stroke-width="1.5" />
+<text x="135" y="222" text-anchor="middle" fill="#222" font-size="15" font-weight="700">1. Engrave</text>
+<rect x="285" y="60" width="190" height="130" fill="#e3c999" stroke="#222" stroke-width="2" />
+<path d="M340 160 L380 90 L420 160 Z" fill="none" stroke="#999" stroke-width="1.5" stroke-linejoin="round" />
+<circle cx="313" cy="88" r="11" fill="#fff" stroke="#8c2828" stroke-width="4"/>
+<circle cx="447" cy="88" r="11" fill="#fff" stroke="#8c2828" stroke-width="4"/>
+<rect x="285" y="60" width="190" height="130" fill="none" stroke="#999" stroke-width="1.5" />
+<text x="380" y="222" text-anchor="middle" fill="#222" font-size="15" font-weight="700">2. Inside cuts</text>
+<rect x="530" y="60" width="190" height="130" fill="#e3c999" stroke="#222" stroke-width="2" />
+<path d="M585 160 L625 90 L665 160 Z" fill="none" stroke="#999" stroke-width="1.5" stroke-linejoin="round" />
+<circle cx="558" cy="88" r="11" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<circle cx="692" cy="88" r="11" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<rect x="530" y="60" width="190" height="130" fill="none" stroke="#8c2828" stroke-width="5" />
+<text x="625" y="222" text-anchor="middle" fill="#222" font-size="15" font-weight="700">3. Outline</text>
+</svg>

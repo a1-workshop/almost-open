@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Separate power paths that meet at the supply</title>
+<rect width="760" height="260" fill="#fff"/>
+<rect x="40" y="90" width="120" height="70" fill="#fff6cf" stroke="#222" stroke-width="2" rx="5"/><text x="100.0" y="121.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Supply</text><text x="100.0" y="139.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >5 V</text>
+<rect x="300" y="30" width="140" height="56" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="370.0" y="54.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Regulator</text><text x="370.0" y="72.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >3.3 V</text>
+<rect x="560" y="30" width="140" height="56" fill="#eaf5ee" stroke="#222" stroke-width="2" rx="5"/><text x="630.0" y="63.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Chip, sensors</text>
+<rect x="300" y="150" width="140" height="56" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="370.0" y="183.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Driver</text>
+<rect x="560" y="150" width="140" height="56" fill="#e3c999" stroke="#222" stroke-width="2" rx="5"/><text x="630.0" y="183.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Motor, lights</text>
+<line x1="161" y1="110" x2="293.4" y2="60.1" stroke="#28466e" stroke-width="2.5" /><path d="M299 58 L288.0 57.0 L291.4 66.0 Z" fill="#28466e"/>
+<line x1="441" y1="58" x2="553.0" y2="58.0" stroke="#28466e" stroke-width="2.5" /><path d="M559 58 L549.1 53.2 L549.1 62.8 Z" fill="#28466e"/>
+<line x1="161" y1="140" x2="293.2" y2="176.4" stroke="#8c2828" stroke-width="5" /><path d="M299 178 L290.7 170.8 L288.2 180.0 Z" fill="#8c2828"/>
+<line x1="441" y1="178" x2="553.0" y2="178.0" stroke="#8c2828" stroke-width="5" /><path d="M559 178 L549.1 173.2 L549.1 182.8 Z" fill="#8c2828"/>
+<text x="230" y="60" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >thin</text>
+<text x="215" y="190" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400" >thick</text>
+<text x="500" y="109" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >signal</text>
+<line x1="630" y1="87" x2="630" y2="118" stroke="#222" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="630" y1="118" x2="370" y2="118" stroke="#222" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="370" y1="118" x2="370.0" y2="143.0" stroke="#222" stroke-width="2.5" /><path d="M370 149 L374.8 139.1 L365.2 139.1 Z" fill="#222"/>
+<text x="380" y="240" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Large currents never pass through the chip’s wires, or its ground</text>
+</svg>

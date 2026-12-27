@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Parts of a gantry router</title>
+<rect width="760" height="400" fill="#fff"/>
+<rect x="110" y="280" width="520" height="26" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<rect x="130" y="306" width="24" height="60" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<rect x="586" y="306" width="24" height="60" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<rect x="130" y="262" width="480" height="18" fill="#d9cbb0" stroke="#222" stroke-width="2" />
+<rect x="170" y="246" width="330" height="16" fill="#e3c999" stroke="#222" stroke-width="2" />
+<rect x="150" y="90" width="30" height="190" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<rect x="560" y="90" width="30" height="190" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<rect x="150" y="80" width="440" height="44" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<rect x="330" y="70" width="80" height="90" fill="#fff" stroke="#222" stroke-width="2" />
+<rect x="350" y="160" width="40" height="40" fill="#aeb6bd" stroke="#222" stroke-width="2" />
+<rect x="365" y="200" width="10" height="48" fill="#fff" stroke="#222" stroke-width="2" />
+<path d="M338 160 H402 L412 215 H328 Z" fill="#eef3f7" stroke="#667" stroke-width="1.5" stroke-linejoin="round" fill-opacity=".5"/>
+<path d="M410 95 C470 20 560 40 640 40" fill="none" stroke="#667" stroke-width="10" stroke-linejoin="round" stroke-opacity=".5"/>
+<line x1="90" y1="100" x2="150" y2="100" stroke="#222" stroke-width="2" />
+<text x="84" y="105" text-anchor="end" fill="#222" font-size="15" font-weight="400" >Gantry</text>
+<line x1="90" y1="185" x2="330" y2="185" stroke="#222" stroke-width="2" />
+<text x="84" y="190" text-anchor="end" fill="#222" font-size="15" font-weight="400" >Dust hood</text>
+<line x1="90" y1="252" x2="195" y2="254" stroke="#222" stroke-width="2" />
+<text x="84" y="250" text-anchor="end" fill="#222" font-size="15" font-weight="400" >Sheet</text>
+<line x1="90" y1="272" x2="130" y2="272" stroke="#222" stroke-width="2" />
+<text x="84" y="278" text-anchor="end" fill="#222" font-size="15" font-weight="400" >Spoilboard</text>
+<line x1="90" y1="295" x2="110" y2="295" stroke="#222" stroke-width="2" />
+<text x="84" y="303" text-anchor="end" fill="#222" font-size="15" font-weight="400" >Bed</text>
+<line x1="410" y1="140" x2="650" y2="140" stroke="#222" stroke-width="2" />
+<text x="655" y="145" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Spindle</text>
+<line x1="390" y1="180" x2="650" y2="180" stroke="#222" stroke-width="2" />
+<text x="655" y="185" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Collet, nut</text>
+<line x1="375" y1="225" x2="650" y2="220" stroke="#222" stroke-width="2" />
+<text x="655" y="225" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Cutter</text>
+<text x="648" y="45" text-anchor="start" fill="#222" font-size="15" font-weight="400" >To dust</text>
+<text x="648" y="62" text-anchor="start" fill="#222" font-size="15" font-weight="400" >collector</text>
+<circle cx="650" cy="320" r="14" fill="#8c2828" stroke="#222" stroke-width="2" />
+<text x="672" y="325" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Stop</text>
+<line x1="610" y1="320" x2="636" y2="320" stroke="#222" stroke-width="2" />
+</svg>

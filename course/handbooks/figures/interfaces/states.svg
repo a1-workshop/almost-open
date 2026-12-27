@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" width="760" height="270" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>States of a simple device</title>
+<rect width="760" height="270" fill="#fff"/>
+<rect x="60" y="60" width="130" height="50" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="125.0" y="90.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Off</text>
+<rect x="310" y="60" width="130" height="50" fill="#eaf5ee" stroke="#222" stroke-width="2" rx="5"/><text x="375.0" y="90.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Ready</text>
+<rect x="560" y="60" width="130" height="50" fill="#fff6cf" stroke="#222" stroke-width="2" rx="5"/><text x="625.0" y="90.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Running</text>
+<rect x="310" y="190" width="130" height="50" fill="#fbe9e9" stroke="#222" stroke-width="2" rx="5"/><text x="375.0" y="220.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Fault</text>
+<line x1="191" y1="75" x2="303.0" y2="75.0" stroke="#222" stroke-width="2.5" /><path d="M309 75 L299.1 70.2 L299.1 79.8 Z" fill="#222"/>
+<line x1="309" y1="98" x2="197.0" y2="98.0" stroke="#222" stroke-width="2.5" /><path d="M191 98 L200.9 102.8 L200.9 93.2 Z" fill="#222"/>
+<line x1="441" y1="75" x2="553.0" y2="75.0" stroke="#222" stroke-width="2.5" /><path d="M559 75 L549.1 70.2 L549.1 79.8 Z" fill="#222"/>
+<line x1="559" y1="98" x2="447.0" y2="98.0" stroke="#222" stroke-width="2.5" /><path d="M441 98 L450.9 102.8 L450.9 93.2 Z" fill="#222"/>
+<text x="250" y="65" text-anchor="middle" fill="#222" font-size="13" font-weight="400" >on</text>
+<text x="250" y="115" text-anchor="middle" fill="#222" font-size="13" font-weight="400" >off</text>
+<text x="500" y="65" text-anchor="middle" fill="#222" font-size="13" font-weight="400" >start</text>
+<text x="500" y="115" text-anchor="middle" fill="#222" font-size="13" font-weight="400" >stop, done</text>
+<line x1="625" y1="111" x2="446.3" y2="202.3" stroke="#8c2828" stroke-width="2.5" /><path d="M441 205 L452.0 204.8 L447.6 196.2 Z" fill="#8c2828"/>
+<text x="565" y="170" text-anchor="middle" fill="#8c2828" font-size="13" font-weight="400" >problem</text>
+<line x1="355" y1="111" x2="355.0" y2="183.0" stroke="#8c2828" stroke-width="2.5" /><path d="M355 189 L359.8 179.1 L350.2 179.1 Z" fill="#8c2828"/>
+<line x1="395" y1="189" x2="395.0" y2="117.0" stroke="#1c6b3a" stroke-width="2.5" /><path d="M395 111 L390.2 120.9 L399.8 120.9 Z" fill="#1c6b3a"/>
+<text x="345" y="155" text-anchor="end" fill="#8c2828" font-size="13" font-weight="400" >problem</text>
+<text x="405" y="155" text-anchor="start" fill="#1c6b3a" font-size="13" font-weight="400" >fixed, reset</text>
+</svg>

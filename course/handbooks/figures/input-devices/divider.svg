@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>A voltage divider, and why the fixed resistor should match</title>
+<rect width="760" height="290" fill="#fff"/>
+<text x="150" y="35" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >3.3 V</text>
+<line x1="150" y1="42" x2="150" y2="65" stroke="#222" stroke-width="2" />
+<rect x="138" y="65" width="24" height="55" fill="#e3c999" stroke="#222" stroke-width="2" />
+<text x="125" y="98" text-anchor="end" fill="#222" font-size="15" font-weight="400" >sensor</text>
+<line x1="150" y1="120" x2="150" y2="165" stroke="#222" stroke-width="2" />
+<line x1="150" y1="143" x2="250" y2="143" stroke="#222" stroke-width="2" />
+<circle cx="150" cy="143" r="4" fill="#222" stroke="#222" stroke-width="2" />
+<circle cx="254" cy="143" r="4" fill="#fff" stroke="#222" stroke-width="2" />
+<text x="268" y="148" text-anchor="start" fill="#222" font-size="15" font-weight="400" >ADC pin</text>
+<rect x="138" y="165" width="24" height="55" fill="#fff" stroke="#222" stroke-width="2" />
+<text x="125" y="198" text-anchor="end" fill="#222" font-size="15" font-weight="400" >fixed</text>
+<line x1="150" y1="220" x2="150" y2="242" stroke="#222" stroke-width="2" />
+<line x1="136" y1="242" x2="164" y2="242" stroke="#222" stroke-width="2" />
+<line x1="142" y1="248" x2="158" y2="248" stroke="#222" stroke-width="2" />
+<line x1="147" y1="254" x2="153" y2="254" stroke="#222" stroke-width="2" />
+<line x1="430" y1="40" x2="430" y2="220" stroke="#222" stroke-width="2" />
+<line x1="430" y1="220" x2="720" y2="220" stroke="#222" stroke-width="2" />
+<path d="M430 40 L430 42 L437 42 L444 43 L451 44 L458 44 L465 46 L472 47 L479 49 L486 51 L493 53 L500 56 L507 60 L514 65 L521 70 L528 76 L535 83 L542 91 L549 100 L556 110 L563 120 L570 130 L577 140 L584 150 L591 160 L598 169 L605 177 L612 184 L619 190 L626 195 L633 200 L640 204 L647 207 L654 209 L661 211 L668 213 L675 214 L682 216 L689 216 L696 217 L703 218 L710 218" fill="none" stroke="#28466e" stroke-width="3" stroke-linejoin="round" />
+<rect x="530" y="46" width="100" height="174" fill="#eaf5ee" stroke="#1c6b3a" stroke-width="1" fill-opacity=".45"/>
+<text x="580" y="35" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="400" >steepest here</text>
+<text x="422" y="48" text-anchor="end" fill="#222" font-size="13" font-weight="400" >3.3 V</text>
+<text x="422" y="224" text-anchor="end" fill="#222" font-size="13" font-weight="400" >0</text>
+<text x="575" y="242" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >sensor resistance, log scale →</text>
+<text x="575" y="264" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="400" >middle: sensor = fixed resistor</text>
+</svg>

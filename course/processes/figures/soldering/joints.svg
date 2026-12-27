@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Good, ball and cold through-hole joints</title>
+<rect width="760" height="290" fill="#fff"/>
+<rect x="40" y="170" width="180" height="26" fill="#7fae8a" stroke="#222" stroke-width="2" />
+<rect x="96" y="162" width="68" height="8" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<rect x="125" y="90" width="10" height="135" fill="#aeb6bd" stroke="#222" stroke-width="2" />
+<path d="M98 162 Q122 156 125 112 H135 Q138 156 162 162 Z" fill="#dfe3e6" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<text x="130" y="250" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="700" >Good</text>
+<text x="130" y="271" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >concave, climbs both</text>
+<rect x="290" y="170" width="180" height="26" fill="#7fae8a" stroke="#222" stroke-width="2" />
+<rect x="346" y="162" width="68" height="8" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<rect x="375" y="90" width="10" height="135" fill="#aeb6bd" stroke="#222" stroke-width="2" />
+<path d="M352 150 A32 27 0 1 1 408 150 Q400 160 380 160 Q360 160 352 150 Z" fill="#dfe3e6" stroke="#222" stroke-width="2" stroke-linejoin="round" /><rect x="375" y="90" width="10" height="25" fill="#aeb6bd" stroke="#222" stroke-width="2" />
+<text x="380" y="250" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >Ball</text>
+<text x="380" y="271" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >sits there, not joined</text>
+<rect x="540" y="170" width="180" height="26" fill="#7fae8a" stroke="#222" stroke-width="2" />
+<rect x="596" y="162" width="68" height="8" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<rect x="625" y="90" width="10" height="135" fill="#aeb6bd" stroke="#222" stroke-width="2" />
+<path d="M600 162 L612 140 L608 126 L624 124 L626 108 L638 126 L650 130 L646 146 L662 162 Z" fill="#dfe3e6" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<text x="630" y="250" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >Cold joint</text>
+<text x="630" y="271" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >lumpy, with sharp points</text>
+<text x="380" y="40" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Side view: lead through a pad</text>
+</svg>

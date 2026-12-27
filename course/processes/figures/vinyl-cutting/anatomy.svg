@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Parts of a vinyl cutter</title>
+<rect width="760" height="300" fill="#fff"/>
+<rect x="130" y="90" width="500" height="90" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<rect x="160" y="60" width="440" height="34" fill="#eef3f7" stroke="#222" stroke-width="2" />
+<rect x="180" y="120" width="400" height="40" fill="#e8b7b7" stroke="#222" stroke-width="2" />
+<rect x="180" y="160" width="400" height="90" fill="#e8b7b7" stroke="#222" stroke-width="2" />
+<rect x="350" y="100" width="54" height="50" fill="#fff" stroke="#222" stroke-width="2" />
+<rect x="370" y="150" width="14" height="16" fill="#aeb6bd" stroke="#222" stroke-width="2" />
+<circle cx="220" cy="168" r="11" fill="#777" stroke="#222" stroke-width="2" />
+<circle cx="540" cy="168" r="11" fill="#777" stroke="#222" stroke-width="2" />
+<line x1="180" y1="110" x2="580" y2="110" stroke="#222" stroke-width="3" />
+<line x1="110" y1="110" x2="180" y2="110" stroke="#222" stroke-width="2" />
+<text x="105" y="115" text-anchor="end" fill="#222" font-size="15" font-weight="400" >Head rail</text>
+<line x1="110" y1="168" x2="209" y2="168" stroke="#222" stroke-width="2" />
+<text x="105" y="173" text-anchor="end" fill="#222" font-size="15" font-weight="400" >Pinch roller</text>
+<line x1="110" y1="225" x2="180" y2="225" stroke="#222" stroke-width="2" />
+<text x="105" y="222" text-anchor="end" fill="#222" font-size="15" font-weight="400" >Film on</text>
+<text x="105" y="240" text-anchor="end" fill="#222" font-size="15" font-weight="400" >its backing</text>
+<line x1="404" y1="120" x2="650" y2="75" stroke="#222" stroke-width="2" />
+<text x="655" y="80" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Head</text>
+<line x1="384" y1="158" x2="650" y2="135" stroke="#222" stroke-width="2" />
+<text x="655" y="140" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Blade holder</text>
+<line x1="300" y1="220" x2="300.0" y2="239.0" stroke="#28466e" stroke-width="2.5" /><path d="M300 245 L304.8 235.1 L295.2 235.1 Z" fill="#28466e"/>
+<line x1="300" y1="220" x2="300.0" y2="196.0" stroke="#28466e" stroke-width="2.5" /><path d="M300 190 L295.2 199.9 L304.8 199.9 Z" fill="#28466e"/>
+<text x="315" y="225" text-anchor="start" fill="#28466e" font-size="15" font-weight="400" >film moves in and out</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" width="760" height="230" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Keep the wet side and the clean side apart</title>
+<rect width="760" height="230" fill="#fff"/>
+<rect x="30" y="40" width="470" height="120" fill="#fbeaea" stroke="#8c2828" stroke-width="2" />
+<rect x="530" y="40" width="200" height="120" fill="#eaf5ee" stroke="#1c6b3a" stroke-width="2" />
+<text x="265" y="65" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >Gloves on: wet side</text>
+<text x="630" y="65" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="700" >Clean side</text>
+<rect x="45" y="85" width="95" height="55" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="92.5" y="117.5" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Print</text>
+<rect x="160" y="85" width="95" height="55" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="207.5" y="117.5" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Wash</text>
+<rect x="275" y="85" width="95" height="55" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="322.5" y="117.5" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Dry</text>
+<rect x="390" y="85" width="95" height="55" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="437.5" y="117.5" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Cure</text>
+<rect x="560" y="85" width="140" height="55" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="630.0" y="117.5" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Finish and use</text>
+<line x1="141" y1="112" x2="153.0" y2="112.0" stroke="#222" stroke-width="2.5" /><path d="M159 112 L149.1 107.2 L149.1 116.8 Z" fill="#222"/>
+<line x1="256" y1="112" x2="268.0" y2="112.0" stroke="#222" stroke-width="2.5" /><path d="M274 112 L264.1 107.2 L264.1 116.8 Z" fill="#222"/>
+<line x1="371" y1="112" x2="383.0" y2="112.0" stroke="#222" stroke-width="2.5" /><path d="M389 112 L379.1 107.2 L379.1 116.8 Z" fill="#222"/>
+<line x1="486" y1="112" x2="553.0" y2="112.0" stroke="#222" stroke-width="2.5" /><path d="M559 112 L549.1 107.2 L549.1 116.8 Z" fill="#222"/>
+<text x="265" y="190" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400" >Resin, wash fluid and wet wipes → hazardous-waste container</text>
+<text x="630" y="190" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >No wet gloves, no resin</text>
+</svg>

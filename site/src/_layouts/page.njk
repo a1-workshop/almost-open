@@ -2,12 +2,15 @@
 layout: base.njk
 bodyClass: doc-page
 ---
-<main class="doc">
+<main class="doc{% if handbook %} handbook{% endif %}">
   <div class="wrap doc__layout">
     {% include "week-nav.njk" %}
     <div class="doc__main">
       <h1 class="doc__title">{{ title }}</h1>
       {% if lead %}<p class="doc__lead">{{ lead }}</p>{% endif %}
+      {% if handbook %}
+      <p class="meta-row"><strong>Handbook draft {{ handbook }}</strong> · General guide, not yet validated in a shop. Equipment differs from shop to shop: fill in part 4 for yours, and follow your own training and posted settings first.</p>
+      {% endif %}
       {% if time or goal %}
       <p class="meta-row">
         {% if time %}<strong>Time:</strong> {{ time }}{% endif %}

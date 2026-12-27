@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>A message reaches everyone; only the named node acts</title>
+<rect width="760" height="250" fill="#fff"/>
+<rect x="30" y="90" width="150" height="60" fill="#fff6cf" stroke="#222" stroke-width="2" rx="5"/><text x="105.0" y="116.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Computer</text><text x="105.0" y="134.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >sends “a2 motor 1”</text>
+<rect x="530" y="25" width="200" height="50" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="630.0" y="55.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >a1: not mine, ignore</text>
+<rect x="530" y="95" width="200" height="50" fill="#eaf5ee" stroke="#222" stroke-width="2" rx="5"/><text x="630.0" y="125.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >a2: mine, act and reply</text>
+<rect x="530" y="165" width="200" height="50" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="630.0" y="195.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >a3: not mine, ignore</text>
+<line x1="181" y1="120" x2="400" y2="120" stroke="#222" stroke-width="3" />
+<line x1="400" y1="50" x2="400" y2="190" stroke="#222" stroke-width="3" />
+<line x1="400" y1="50" x2="523.0" y2="50.0" stroke="#222" stroke-width="2.5" /><path d="M529 50 L519.1 45.2 L519.1 54.8 Z" fill="#222"/>
+<line x1="400" y1="120" x2="523.0" y2="120.0" stroke="#222" stroke-width="2.5" /><path d="M529 120 L519.1 115.2 L519.1 124.8 Z" fill="#222"/>
+<line x1="400" y1="190" x2="523.0" y2="190.0" stroke="#222" stroke-width="2.5" /><path d="M529 190 L519.1 185.2 L519.1 194.8 Z" fill="#222"/>
+<path d="M600 146 V157 H260 V152" fill="none" stroke="#fff" stroke-width="0" stroke-linejoin="round" />
+<text x="290" y="110" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >to · topic · value</text>
+<text x="380" y="238" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >Prove both: the right node acts, and the others do nothing</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>A motor draws the most current when it starts or cannot turn</title>
+<rect width="760" height="240" fill="#fff"/>
+<line x1="80" y1="30" x2="80" y2="190" stroke="#222" stroke-width="2" />
+<line x1="80" y1="190" x2="700" y2="190" stroke="#222" stroke-width="2" />
+<path d="M80 190 H140 V50 C170 130 200 150 260 150 H470 C480 150 482 50 495 50 H680" fill="none" stroke="#28466e" stroke-width="3" stroke-linejoin="round" />
+<text x="70" y="55" text-anchor="end" fill="#222" font-size="13" font-weight="400" >current</text>
+<text x="180" y="55" text-anchor="start" fill="#8c2828" font-size="15" font-weight="400" >start</text>
+<text x="365" y="140" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >running</text>
+<text x="590" y="40" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400" >blocked: as high as at the start</text>
+<text x="690" y="212" text-anchor="end" fill="#222" font-size="15" font-weight="400" >time →</text>
+<text x="380" y="228" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >Size the supply, driver and wires for the top line</text>
+</svg>
