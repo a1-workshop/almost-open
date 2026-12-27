@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>A switch bounces before it settles</title>
+<rect width="760" height="250" fill="#fff"/>
+<line x1="70" y1="40" x2="70" y2="180" stroke="#222" stroke-width="2" />
+<line x1="70" y1="180" x2="710" y2="180" stroke="#222" stroke-width="2" />
+<path d="M70 60 H220 V160 H232 V60 H240 V160 H262 V60 H268 V160 H700" fill="none" stroke="#28466e" stroke-width="3" stroke-linejoin="round" />
+<text x="62" y="65" text-anchor="end" fill="#222" font-size="15" font-weight="400" >1</text>
+<text x="62" y="165" text-anchor="end" fill="#222" font-size="15" font-weight="400" >0</text>
+<text x="150" y="45" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >open</text>
+<text x="244" y="45" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400" >bounces</text>
+<line x1="268" y1="190" x2="470" y2="190" stroke="#28466e" stroke-width="1.8" /><line x1="268" y1="184" x2="268" y2="196" stroke="#28466e" stroke-width="2" /><line x1="470" y1="184" x2="470" y2="196" stroke="#28466e" stroke-width="2" /><text x="369.0" y="210" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >wait 10 to 20 ms</text>
+<line x1="470" y1="120" x2="470.0" y2="151.0" stroke="#1c6b3a" stroke-width="2.5" /><path d="M470 157 L474.8 147.1 L465.2 147.1 Z" fill="#1c6b3a"/>
+<text x="470" y="110" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="400" >accept the press here</text>
+<text x="690" y="205" text-anchor="end" fill="#222" font-size="15" font-weight="400" >time →</text>
+</svg>

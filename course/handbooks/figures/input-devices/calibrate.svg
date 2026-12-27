@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="760" height="280" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Two known points make a line; a third tests it</title>
+<rect width="760" height="280" fill="#fff"/>
+<line x1="110" y1="30" x2="110" y2="220" stroke="#222" stroke-width="2" />
+<line x1="110" y1="220" x2="560" y2="220" stroke="#222" stroke-width="2" />
+<line x1="140" y1="205" x2="530" y2="55" stroke="#28466e" stroke-width="2.5" />
+<circle cx="180" cy="190" r="7" fill="#1c6b3a" stroke="#222" stroke-width="2" />
+<circle cx="480" cy="74" r="7" fill="#1c6b3a" stroke="#222" stroke-width="2" />
+<circle cx="330" cy="145" r="7" fill="#8c2828" stroke="#222" stroke-width="2" />
+<line x1="330" y1="138" x2="330" y2="132" stroke="#8c2828" stroke-width="2" />
+<text x="192" y="208" text-anchor="start" fill="#1c6b3a" font-size="15" font-weight="400" >known low</text>
+<text x="470" y="55" text-anchor="end" fill="#1c6b3a" font-size="15" font-weight="400" >known high</text>
+<text x="345" y="160" text-anchor="start" fill="#8c2828" font-size="15" font-weight="400" >check point: its distance</text>
+<text x="345" y="178" text-anchor="start" fill="#8c2828" font-size="15" font-weight="400" >from the line is your error</text>
+<text x="335" y="245" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >raw count →</text>
+<text x="100" y="40" text-anchor="end" fill="#222" font-size="15" font-weight="400" >true</text>
+<text x="100" y="58" text-anchor="end" fill="#222" font-size="15" font-weight="400" >value</text>
+</svg>
