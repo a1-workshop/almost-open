@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>A hollow part needs two holes</title>
+<rect width="760" height="260" fill="#fff"/>
+<path d="M60 60 H300 V200 H60 Z" fill="#f2e4c6" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M80 80 H280 V180 H80 Z" fill="#c9a9da" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<text x="180" y="135" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >trapped resin</text>
+<text x="180" y="232" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >No holes</text>
+<text x="180" y="252" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >may crack or leak weeks later</text>
+<path d="M460 60 H550 V80 H480 V180 H590 V200 H460 Z" fill="#f2e4c6" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M570 60 H700 V200 H610 V180 H680 V80 H570 Z" fill="#f2e4c6" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M600 205 q-7 12 0 17 q7 -5 0 -17 Z" fill="#c9a9da" stroke="#7a4c94" stroke-width="1.5" stroke-linejoin="round" />
+<line x1="560" y1="30" x2="560.0" y2="66.0" stroke="#28466e" stroke-width="2.5" /><path d="M560 72 L564.8 62.1 L555.2 62.1 Z" fill="#28466e"/>
+<text x="575" y="35" text-anchor="start" fill="#28466e" font-size="15" font-weight="400" >air in</text>
+<text x="580" y="135" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >empty</text>
+<text x="560" y="247" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="700" >Two holes</text>
+</svg>

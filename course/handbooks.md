@@ -24,14 +24,14 @@ These handbooks are **general**. Equipment, materials and rules differ from shop
 | [Laser cutting](processes/laser-cutting.md) | 2 | Illustrated draft |
 | [Parametric press-fit](processes/parametric-press-fit.md) | 2, 7 | Draft |
 | [FDM printing](processes/fdm-printing.md) | 4 | Draft |
-| [Resin printing](processes/resin-printing.md) | 4 | Draft |
+| [Resin printing](processes/resin-printing.md) | 4 | Illustrated draft |
 | [3D scanning](processes/3d-scanning.md) | 4 | Draft |
 | [Board milling](processes/pcb-milling.md) | 6 | Draft |
 | [Board house](processes/board-house.md) | 6 | Draft |
 | [Soldering](processes/soldering.md) | 6 | Draft |
 | [CNC routing](processes/cnc-routing.md) | 7 | Illustrated draft |
-| [Molding and casting](processes/molding-casting.md) | 11 | Draft |
-| [Composites](processes/composites.md) | 11 | Draft |
+| [Molding and casting](processes/molding-casting.md) | 11 | Illustrated draft |
+| [Composites](processes/composites.md) | 11 | Illustrated draft |
 | [Documentation and version control](weeks/02-cutting-docs.md) | 1, 2 | Planned |
 | [Computer-aided design](weeks/01-principles-cad.md) | 1 | Planned |
 | [Embedded programming](weeks/03-embedded.md) | 3 | Planned |
