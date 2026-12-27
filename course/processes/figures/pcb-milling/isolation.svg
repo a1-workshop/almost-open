@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" width="760" height="270" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>A trace is what is left between two milled gaps</title>
+<rect width="760" height="270" fill="#fff"/>
+<rect x="40" y="120" width="680" height="60" fill="#c9b27c" stroke="#222" stroke-width="2" />
+<rect x="40" y="104" width="170" height="16" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<rect x="240" y="104" width="90" height="16" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<rect x="360" y="104" width="90" height="16" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<rect x="480" y="104" width="240" height="16" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<rect x="210" y="100" width="30" height="28" fill="#fff" stroke="#fff" stroke-width="0" /><path d="M210 104 V128 H240 V104" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<rect x="330" y="100" width="30" height="28" fill="#fff" stroke="#fff" stroke-width="0" /><path d="M330 104 V128 H360 V104" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<rect x="450" y="100" width="30" height="28" fill="#fff" stroke="#fff" stroke-width="0" /><path d="M450 104 V128 H480 V104" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M211 45 H239 V126 H211 Z" fill="#eee" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<text x="225" y="35" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >tool</text>
+<text x="285" y="90" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >trace</text>
+<text x="405" y="90" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >trace</text>
+<text x="600" y="90" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >copper left over (ground fill)</text>
+<text x="120" y="90" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >copper</text>
+<text x="600" y="156" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >board material</text>
+<line x1="210" y1="195" x2="240" y2="195" stroke="#28466e" stroke-width="1.8" /><line x1="210" y1="189" x2="210" y2="201" stroke="#28466e" stroke-width="2" /><line x1="240" y1="189" x2="240" y2="201" stroke="#28466e" stroke-width="2" /><text x="225.0" y="215" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" ></text>
+<line x1="330" y1="195" x2="360" y2="195" stroke="#28466e" stroke-width="1.8" /><line x1="330" y1="189" x2="330" y2="201" stroke="#28466e" stroke-width="2" /><line x1="360" y1="189" x2="360" y2="201" stroke="#28466e" stroke-width="2" /><text x="345.0" y="215" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" ></text>
+<line x1="450" y1="195" x2="480" y2="195" stroke="#28466e" stroke-width="1.8" /><line x1="450" y1="189" x2="450" y2="201" stroke="#28466e" stroke-width="2" /><line x1="480" y1="189" x2="480" y2="201" stroke="#28466e" stroke-width="2" /><text x="465.0" y="215" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" ></text>
+<text x="345" y="230" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >gaps: never narrower than the tool</text>
+<text x="380" y="256" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Cross-section. Copper is drawn much thicker than it is</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" width="760" height="270" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Hold the board to a light to find copper left in a gap</title>
+<rect width="760" height="270" fill="#fff"/>
+<rect x="60" y="40" width="300" height="170" fill="#fff6cf" stroke="#222" stroke-width="2" />
+<rect x="60" y="40" width="300" height="45" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<rect x="60" y="95" width="300" height="45" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<rect x="60" y="150" width="300" height="60" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<rect x="200" y="84" width="10" height="12" fill="#d08a4e" stroke="#d08a4e" stroke-width="0" />
+<circle cx="205" cy="90" r="24" fill="none" stroke="#8c2828" stroke-width="3" />
+<text x="210" y="235" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400" >a thread of copper blocks the light</text>
+<rect x="440" y="95" width="140" height="16" fill="#c9b27c" stroke="#222" stroke-width="2" />
+<line x1="440" y1="94" x2="580" y2="94" stroke="#d08a4e" stroke-width="4" />
+<circle cx="510" cy="180" r="20" fill="#ffe680" stroke="#222" stroke-width="2" />
+<line x1="492" y1="155" x2="474" y2="118" stroke="#b8862b" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="510" y1="155" x2="510" y2="118" stroke="#b8862b" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="528" y1="155" x2="546" y2="118" stroke="#b8862b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="510" y="225" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >lamp behind the board</text>
+<path d="M470 40 Q510 15 550 40 Q510 65 470 40 Z" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<circle cx="510" cy="40" r="9" fill="#222" stroke="#222" stroke-width="2" />
+<text x="565" y="45" text-anchor="start" fill="#222" font-size="15" font-weight="400" >eye, with a magnifier</text>
+<text x="590" y="108" text-anchor="start" fill="#222" font-size="15" font-weight="400" >board</text>
+</svg>
