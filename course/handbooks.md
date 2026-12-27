@@ -32,17 +32,17 @@ These handbooks are **general**. Equipment, materials and rules differ from shop
 | [CNC routing](processes/cnc-routing.md) | 7 | Illustrated draft |
 | [Molding and casting](processes/molding-casting.md) | 11 | Illustrated draft |
 | [Composites](processes/composites.md) | 11 | Illustrated draft |
-| [Documentation and version control](weeks/02-cutting-docs.md) | 1, 2 | Planned |
-| [Computer-aided design](weeks/01-principles-cad.md) | 1 | Planned |
-| [Embedded programming](weeks/03-embedded.md) | 3 | Planned |
-| [Electronics design](weeks/05-electronics-design.md) | 5 | Planned |
-| [Test and debugging](weeks/06-electronics-production.md) | 5, 6 | Planned |
-| [Input devices](weeks/08-input-devices.md) | 8 | Planned |
-| [Output devices and power](weeks/09-output-devices.md) | 9 | Planned |
-| [Machine design and motion](weeks/10-machines.md) | 10 | Planned |
-| [Networking](weeks/12-networking.md) | 12 | Planned |
-| [Interfaces](weeks/12-networking.md) | 12 | Planned |
-| [System integration](weeks/13-integration.md) | 13 | Planned |
+| [Documentation and version control](handbooks/documentation.md) | 1, 2 | Illustrated draft |
+| [Computer-aided design](handbooks/cad.md) | 1 | Illustrated draft |
+| [Embedded programming](handbooks/embedded.md) | 3 | Illustrated draft |
+| [Electronics design](handbooks/electronics-design.md) | 5 | Illustrated draft |
+| [Test and debugging](handbooks/debugging.md) | 5, 6 | Illustrated draft |
+| [Input devices](handbooks/input-devices.md) | 8 | Illustrated draft |
+| [Output devices and power](handbooks/output-devices.md) | 9 | Illustrated draft |
+| [Machine design and motion](handbooks/machine-design.md) | 10 | Illustrated draft |
+| [Networking](handbooks/networking.md) | 12 | Illustrated draft |
+| [Interfaces](handbooks/interfaces.md) | 12 | Illustrated draft |
+| [System integration](handbooks/integration.md) | 13 | Illustrated draft |
 
 Nothing is validated yet. The order to do it in should follow the danger: CNC routing, laser cutting, resin printing, then molding and composites.
 
