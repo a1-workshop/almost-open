@@ -25,8 +25,9 @@ Markdown in `course/` is the SSOT. The site is generated; do not hand-mirror les
 
 | Path | Role |
 | --- | --- |
-| `course/` | Open curriculum (weeks, processes, tools, references) |
-| `site/` | Eleventy layouts and CSS |
+| `course/` | Open curriculum: start page, 15 weeks, processes, tools, topics, final project, references |
+| `course/processes/` | Process pages in the five-part [handbook format](course/handbooks.md) |
+| `site/` | Eleventy layouts, Markdown additions, screen and print CSS |
 | `.github/workflows/` | Pages deploy |
 | `AGENTS.md` | Cursor / author standing policy |
 | `.cursor/rules/` | Scoped authoring rules |
@@ -40,3 +41,7 @@ Authors/agents: see [`AGENTS.md`](AGENTS.md).
 ## Brand
 
 **How To Make (almost) Anything** — reading-first, FOSS-default, week spine inspired by MIT HTMAA. Repo slug: `almost-open`.
+
+## License
+
+Text and figures: CC BY-SA 4.0. Code: MIT. See [`LICENSE.md`](LICENSE.md).
