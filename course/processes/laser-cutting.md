@@ -149,7 +149,7 @@ Engrave first, then cut inside shapes, then outlines (Figure 4). Once its outlin
 
 *Figure 5. Common joints for sheet material. Each needs its own clearance test.*
 
-Fit comes from testing, not from a table. See [parametric press-fit](parametric-press-fit.md) for how to choose a joint and drive it from measured numbers.
+Fit comes from testing, not from a table, and each joint in Figure 5 behaves differently. See [parametric press-fit](parametric-press-fit.md) for how to choose a joint and drive it from measured numbers.
 
 ### Reading the result
 
