@@ -13,6 +13,7 @@ Each part was allowed to sit on a bench. Now they share one enclosure, one suppl
 - Week 12: a crude version that works from end to end
 - Your [system diagram and parts list](../final-project.md#the-system-diagram)
 - Connectors, stranded wire, cable ties, heat-shrink, standoffs and screws
+- Handbook: [system integration](../handbooks/integration.md)
 
 ## Concepts
 

@@ -1,11 +1,9 @@
 ---
 title: Handbooks
-lead: The plan for turning each subject into a printed manual, and the format to write it in.
+lead: One illustrated manual for every subject in the course, and the format they share.
 ---
 
-A week page teaches a subject once. A **handbook** stays beside the machine. It is short, it prints well, and people rely on it when their hands are busy. The aim is one handbook for every subject in this course.
-
-The [process pages](processes/index.md) are the first drafts. They already use the handbook structure, and each one prints with its checklist on a separate page.
+A week page teaches a subject once. A **handbook** stays beside the machine. It is short, it prints well, and people rely on it when their hands are busy. Every subject in this course has one, and each prints with its checklist on a separate page.
 
 These handbooks are **general**. Equipment, materials and rules differ from shop to shop, so they name no machine and leave blanks for local values. A shop that adopts one fills in part 4, adjusts parts 1 and 2 to its own policy, and validates its own copy.
 
@@ -13,7 +11,6 @@ These handbooks are **general**. Equipment, materials and rules differ from shop
 
 | Stage | Meaning |
 | --- | --- |
-| **Planned** | No handbook page yet; the week page covers the subject |
 | **Draft** | All five parts are written. Not checked in a shop |
 | **Illustrated draft** | Full text, line drawings, tests and record tables. Not checked in a shop |
 | **Validated** | One shop has filled it in, followed it on its own equipment and signed it off, with a date |
@@ -66,7 +63,7 @@ Subjects without a machine keep the same parts. In electronics design, part 4 ho
 - Write button and menu names exactly as the machine shows them, in bold.
 - Never invent a number. Leave the blank, and say who can fill it.
 - Prefer line drawings to photos. Label the parts a person has to touch.
-- Store figures as SVG in `course/processes/figures/<process>/`. Put the image on its own line, then an italic caption that starts with its number.
+- Store figures as SVG in `course/processes/figures/<process>/` or `course/handbooks/figures/<subject>/`. Put the image on its own line, then an italic caption that starts with its number.
 - Say what each figure shows in its caption, and mention it in the text.
 
 ### Callouts
@@ -90,6 +87,7 @@ In Markdown these are `> [!CAUTION]`, `> [!WARNING]` and `> [!NOTE]`.
 ---
 title: <Process>
 lead: <One sentence: what it does.>
+order: <place in the menu>
 handbook: "0.1"
 ---
 

@@ -16,6 +16,7 @@ It is a heavy week. Do it in this order, and stop each task when its time is up:
 - Safety training on the laser and the vinyl cutter
 - Calipers, vinyl, transfer tape, and flat sheet stock such as cardboard or plywood your shop allows
 - Process pages: [vinyl](../processes/vinyl-cutting.md), [laser](../processes/laser-cutting.md), [press-fit](../processes/parametric-press-fit.md)
+- Handbook: [documentation](../handbooks/documentation.md)
 
 ## Concepts
 

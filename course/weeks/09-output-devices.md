@@ -18,6 +18,7 @@ A pin gives a few milliamps. Motors, bright lights and speakers want hundreds or
 - A multimeter; a bench supply with a current limit is a great help
 - For motors, solenoids and relays: a flyback diode
 - Process page: [soldering](../processes/soldering.md)
+- Handbook: [outputs and power](../handbooks/output-devices.md)
 
 ## Concepts
 

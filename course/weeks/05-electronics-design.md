@@ -15,6 +15,7 @@ You design a board this week and make it in [week 6](06-electronics-production.m
 - The smallest trace and gap your process can make: from your lab’s tests, or the board house’s published limits
 - A multimeter; a logic analyzer or oscilloscope if you can borrow one
 - Process pages: [board milling](../processes/pcb-milling.md), [board house](../processes/board-house.md)
+- Handbooks: [electronics design](../handbooks/electronics-design.md), [debugging](../handbooks/debugging.md)
 
 ## Concepts
 

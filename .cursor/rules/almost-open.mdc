@@ -24,13 +24,13 @@ Standing repo law: [`AGENTS.md`](../../AGENTS.md). Keep agent policy out of gene
 - Do not invent lecture transcripts where evidence is missing. Gaps stay gaps.
 - Prefer FOSS worked paths. Commercial tools are catalog alternatives, not mandates.
 - Lab safety training and local machine settings override any number in a guide.
-- Process pages use five numbered parts and set `handbook:` and `order:` in front matter; see `course/handbooks.md`. Leave unknown machine settings blank.
+- Process pages and `course/handbooks/` pages use five numbered parts and set `handbook:` and `order:` in front matter; see `course/handbooks.md`. Keep them general: name no machine as required, and leave unknown or local settings blank.
 - Callouts: `> [!CAUTION]` (Hazard), `> [!WARNING]`, `> [!NOTE]`. Checklists: `- [ ]`.
 - Assessment signals (Done when) stay even when depth is thin.
 
 ## Site
 
-- Eleventy builds from `course/**/*.md` only. Shallow URLs: `/`, `/start/`, `/weeks/NN/`, `/processes/NAME/`, `/topics/NAME/`, `/tools/`, `/references/` (served under pathPrefix `/almost-open/` on project Pages).
+- Eleventy builds from `course/**/*.md` only. Shallow URLs: `/`, `/start/`, `/weeks/NN/`, `/processes/NAME/`, `/handbooks/NAME/`, `/topics/NAME/`, `/tools/`, `/references/` (served under pathPrefix `/almost-open/` on project Pages).
 - Keep the reading-first light theme; do not re-port a1-workshop.github.io proposal chrome as the course UI.
 - Curriculum edits stay in this repo (`course/`, `site/`). Org hub listing lives in sibling `a1-workshop.github.io` — link the live hub URL from README/references when needed; do not vendor `course/` into the hub.
 

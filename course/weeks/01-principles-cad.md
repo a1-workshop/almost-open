@@ -13,6 +13,7 @@ This week is the sketch the rest of the course grows from. Decide what the objec
 - A computer with [Git, Inkscape, FreeCAD, GIMP and Blender](../tools/index.md) installed
 - Paper and a pencil
 - No machines
+- Handbooks: [documentation](../handbooks/documentation.md), [CAD](../handbooks/cad.md)
 
 ## Concepts
 

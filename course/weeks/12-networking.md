@@ -14,6 +14,7 @@ Two jobs this week. First, boards talk to **each other**. Then a board talks to 
 - A second board to talk to. At least one of the two must be your own
 - Python with `pyserial` on your computer
 - [Tools for interfaces and networks](../tools/index.md#networks-and-interfaces)
+- Handbooks: [networking](../handbooks/networking.md), [interfaces](../handbooks/interfaces.md)
 
 ## Concepts
 

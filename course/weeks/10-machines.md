@@ -15,6 +15,7 @@ This is group work. Three to five people suits it. Working alone, build one axis
 - Weeks 7 to 9: machining, sensing and driving
 - Motors and drivers, bearings, shafts or rails, belts or screws, limit switches
 - Somewhere the machine can stay assembled for the week
+- Handbook: [machine design](../handbooks/machine-design.md)
 
 ## Concepts
 

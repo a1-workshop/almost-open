@@ -27,6 +27,7 @@ Markdown in `course/` is the SSOT. The site is generated; do not hand-mirror les
 | --- | --- |
 | `course/` | Open curriculum: start page, 15 weeks, processes, tools, topics, final project, references |
 | `course/processes/` | Process pages in the five-part [handbook format](course/handbooks.md) |
+| `course/handbooks/` | Handbooks for subjects without one machine: CAD, electronics, debugging, networking and more |
 | `site/` | Eleventy layouts, Markdown additions, screen and print CSS |
 | `.github/workflows/` | Pages deploy |
 | `AGENTS.md` | Cursor / author standing policy |

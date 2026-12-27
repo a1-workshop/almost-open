@@ -14,6 +14,7 @@ A sensor turns something physical into a voltage or a message. The work this wee
 - One sensor and its datasheet
 - A multimeter, and an oscilloscope or logic analyzer
 - Process page: [soldering](../processes/soldering.md)
+- Handbook: [input devices](../handbooks/input-devices.md)
 
 ## Concepts
 

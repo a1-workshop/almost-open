@@ -54,7 +54,7 @@ Inspired by MIT’s [How To Make (almost) Anything](https://fab.cba.mit.edu/clas
 | [Processes](processes/index.md) | How each machine or method works, with a checklist to print |
 | [Tools](tools/index.md) | Free software for each job, and the commercial equivalents |
 | [Composites](topics/composites.md), [sharing your work](topics/sharing.md), [using AI](topics/ai.md) | Topics that fit more than one week |
-| [Handbooks](handbooks.md) | Where the process pages are heading |
+| [Handbooks](handbooks.md) | An illustrated manual for every subject, from CAD to integration |
 
 > [!WARNING]
 > Safety training at your shop, and the settings posted on its machines, override every number in this course.

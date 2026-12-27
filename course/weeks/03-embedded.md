@@ -14,6 +14,7 @@ A microcontroller is a small computer that runs one program, from the moment it 
 - A USB cable that carries data. Many carry only power
 - A button, an LED, a 330 Ω resistor and a breadboard
 - [MicroPython, or the Arduino IDE or PlatformIO](../tools/index.md#embedded-programming)
+- Handbook: [embedded programming](../handbooks/embedded.md)
 
 ## Concepts
 

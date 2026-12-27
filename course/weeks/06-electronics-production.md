@@ -15,6 +15,7 @@ This week turns the [week 5](05-electronics-design.md) layout into a working boa
 - FR1 blanks, sharp end mills, double-sided tape and eye protection
 - Soldering station, thin solder, flux, tweezers, solder wick, magnifier and fume extraction
 - Process pages: [board milling](../processes/pcb-milling.md), [board house](../processes/board-house.md), [soldering](../processes/soldering.md)
+- Handbook: [debugging](../handbooks/debugging.md)
 
 ## Concepts
 
