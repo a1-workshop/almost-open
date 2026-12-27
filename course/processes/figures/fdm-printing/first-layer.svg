@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 245" width="760" height="245" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>First layer too high, right and too low</title>
+<rect width="760" height="245" fill="#fff"/>
+<line x1="30" y1="170" x2="230" y2="170" stroke="#aeb6bd" stroke-width="8" />
+<ellipse cx="64" cy="152" rx="13" ry="14" fill="#f2e4c6" stroke="#222" stroke-width="1.6"/>
+<ellipse cx="97" cy="152" rx="13" ry="14" fill="#f2e4c6" stroke="#222" stroke-width="1.6"/>
+<ellipse cx="130" cy="152" rx="13" ry="14" fill="#f2e4c6" stroke="#222" stroke-width="1.6"/>
+<ellipse cx="163" cy="152" rx="13" ry="14" fill="#f2e4c6" stroke="#222" stroke-width="1.6"/>
+<ellipse cx="196" cy="152" rx="13" ry="14" fill="#f2e4c6" stroke="#222" stroke-width="1.6"/>
+<text x="130" y="205" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >Nozzle too high</text>
+<text x="130" y="226" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >round lines, gaps, peels off</text>
+<line x1="280" y1="170" x2="480" y2="170" stroke="#aeb6bd" stroke-width="8" />
+<ellipse cx="314" cy="157" rx="17" ry="9" fill="#f2e4c6" stroke="#222" stroke-width="1.6"/>
+<ellipse cx="347" cy="157" rx="17" ry="9" fill="#f2e4c6" stroke="#222" stroke-width="1.6"/>
+<ellipse cx="380" cy="157" rx="17" ry="9" fill="#f2e4c6" stroke="#222" stroke-width="1.6"/>
+<ellipse cx="413" cy="157" rx="17" ry="9" fill="#f2e4c6" stroke="#222" stroke-width="1.6"/>
+<ellipse cx="446" cy="157" rx="17" ry="9" fill="#f2e4c6" stroke="#222" stroke-width="1.6"/>
+<text x="380" y="205" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="700" >Right</text>
+<text x="380" y="226" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >slightly squashed, touching</text>
+<line x1="530" y1="170" x2="730" y2="170" stroke="#aeb6bd" stroke-width="8" />
+<ellipse cx="564" cy="162" rx="20" ry="4" fill="#f2e4c6" stroke="#222" stroke-width="1.6"/>
+<ellipse cx="597" cy="162" rx="20" ry="4" fill="#f2e4c6" stroke="#222" stroke-width="1.6"/>
+<ellipse cx="630" cy="162" rx="20" ry="4" fill="#f2e4c6" stroke="#222" stroke-width="1.6"/>
+<ellipse cx="663" cy="162" rx="20" ry="4" fill="#f2e4c6" stroke="#222" stroke-width="1.6"/>
+<ellipse cx="696" cy="162" rx="20" ry="4" fill="#f2e4c6" stroke="#222" stroke-width="1.6"/>
+<text x="630" y="205" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >Nozzle too low</text>
+<text x="630" y="226" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >thin, scraped, rough</text>
+<text x="380" y="40" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >End view of five lines on the bed</text>
+</svg>
