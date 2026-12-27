@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Fabric bridges across a sharp corner and follows a round one</title>
+<rect width="760" height="240" fill="#fff"/>
+<path d="M40 40 H100 V170 H330 V200 H40 Z" fill="#aeb6bd" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M100 40 H112 V120 Q118 158 156 158 H330 V170 H144 Q100 170 100 126 Z" fill="#e3c999" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M100 128 Q102 168 142 170 H100 Z" fill="#fff" stroke="#8c2828" stroke-width="2" stroke-linejoin="round" />
+<line x1="108" y1="163" x2="170" y2="110" stroke="#8c2828" stroke-width="2" />
+<text x="175" y="108" text-anchor="start" fill="#8c2828" font-size="15" font-weight="400" >void: fabric does not reach</text>
+<text x="190" y="226" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >Sharp corner</text>
+<path d="M430 40 H490 V120 Q490 170 540 170 H720 V200 H430 Z" fill="#aeb6bd" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M490 40 H502 V120 Q502 158 540 158 H720 V170 H540 Q490 170 490 120 Z" fill="#e3c999" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<text x="580" y="226" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="700" >Rounded corner</text>
+</svg>

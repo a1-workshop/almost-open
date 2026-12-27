@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" width="760" height="270" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>A sealed vacuum bag over a mold</title>
+<rect width="760" height="270" fill="#fff"/>
+<rect x="60" y="190" width="640" height="24" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<path d="M250 190 V150 Q380 90 510 150 V190 Z" fill="#aeb6bd" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M250 150 Q380 90 510 150 L510 138 Q380 78 250 138 Z" fill="#e3c999" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M110 190 L200 180 Q240 175 242 140 Q380 60 518 140 Q520 175 560 180 L650 190" fill="none" stroke="#28466e" stroke-width="3" stroke-linejoin="round" />
+<rect x="95" y="180" width="26" height="10" fill="#8c2828" stroke="#8c2828" stroke-width="2" />
+<rect x="639" y="180" width="26" height="10" fill="#8c2828" stroke="#8c2828" stroke-width="2" />
+<path d="M600 184 V140 H690" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round" />
+<circle cx="690" cy="140" r="24" fill="#fff" stroke="#222" stroke-width="2" />
+<line x1="690" y1="140" x2="703" y2="128" stroke="#8c2828" stroke-width="3" />
+<text x="690" y="100" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Gauge and pump</text>
+<line x1="300" y1="50" x2="310.2" y2="82.3" stroke="#28466e" stroke-width="2.5" /><path d="M312 88 L313.6 77.1 L304.5 80.0 Z" fill="#28466e"/>
+<line x1="380" y1="35" x2="380.0" y2="72.0" stroke="#28466e" stroke-width="2.5" /><path d="M380 78 L384.8 68.1 L375.2 68.1 Z" fill="#28466e"/>
+<line x1="460" y1="50" x2="449.8" y2="82.3" stroke="#28466e" stroke-width="2.5" /><path d="M448 88 L455.5 80.0 L446.4 77.1 Z" fill="#28466e"/>
+<text x="380" y="25" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >air pressure, the same everywhere</text>
+<line x1="108" y1="192" x2="108" y2="235" stroke="#8c2828" stroke-width="2" />
+<text x="108" y="252" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400" >sealing tape</text>
+<text x="380" y="175" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >mold</text>
+<line x1="290" y1="132" x2="200" y2="95" stroke="#222" stroke-width="2" />
+<text x="195" y="95" text-anchor="end" fill="#222" font-size="15" font-weight="400" >part</text>
+</svg>
