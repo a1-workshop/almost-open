@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Pour a thin stream into the lowest point</title>
+<rect width="760" height="290" fill="#fff"/>
+<path d="M110 110 H130 V240 H250 V110 H270 V260 H110 Z" fill="#cfe3ea" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<rect x="130" y="205" width="120" height="35" fill="#e3c999" stroke="#222" stroke-width="2" />
+<path d="M60 40 L105 25 L125 70 L80 85 Z" fill="#f2e4c6" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M122 60 C140 62 145 90 145 205" fill="none" stroke="#a98548" stroke-width="4" stroke-linejoin="round" />
+<text x="190" y="284" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="700" >High, thin, into one corner</text>
+<text x="290" y="150" text-anchor="start" fill="#222" font-size="15" font-weight="400" >bubbles stretch</text>
+<text x="290" y="168" text-anchor="start" fill="#222" font-size="15" font-weight="400" >and burst</text>
+<path d="M480 110 H500 V240 H620 V110 H640 V260 H480 Z" fill="#cfe3ea" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<rect x="500" y="205" width="120" height="35" fill="#e3c999" stroke="#222" stroke-width="2" />
+<path d="M515 70 L560 55 L585 100 L540 115 Z" fill="#f2e4c6" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<path d="M555 112 L590 98 L590 205 H545 Z" fill="#e3c999" stroke="#a98548" stroke-width="2" stroke-linejoin="round" />
+<circle cx="520" cy="218" r="4" fill="#fff" stroke="#222" stroke-width="2" />
+<circle cx="560" cy="226" r="4" fill="#fff" stroke="#222" stroke-width="2" />
+<circle cx="596" cy="216" r="4" fill="#fff" stroke="#222" stroke-width="2" />
+<circle cx="577" cy="212" r="4" fill="#fff" stroke="#222" stroke-width="2" />
+<circle cx="540" cy="230" r="4" fill="#fff" stroke="#222" stroke-width="2" />
+<text x="560" y="284" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >Low, thick, in the middle</text>
+<text x="655" y="150" text-anchor="start" fill="#222" font-size="15" font-weight="400" >air folded in</text>
+</svg>

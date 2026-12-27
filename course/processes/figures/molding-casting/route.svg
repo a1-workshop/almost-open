@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Hard master, silicone mold, hard cast</title>
+<rect width="760" height="290" fill="#fff"/>
+<rect x="40" y="150" width="180" height="30" fill="#aeb6bd" stroke="#222" stroke-width="2" />
+<rect x="40" y="80" width="14" height="70" fill="#aeb6bd" stroke="#222" stroke-width="2" />
+<rect x="206" y="80" width="14" height="70" fill="#aeb6bd" stroke="#222" stroke-width="2" />
+<path d="M90 150 V120 Q130 90 170 120 V150 Z" fill="#aeb6bd" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<text x="130" y="232" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >1. Master, with walls</text>
+<text x="130" y="254" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >same shape as the part</text>
+<line x1="235" y1="130" x2="274.0" y2="130.0" stroke="#222" stroke-width="2.5" /><path d="M280 130 L270.1 125.2 L270.1 134.8 Z" fill="#222"/>
+<path d="M300 80 H452 V180 H416 V150 Q376 120 336 150 V180 H300 Z" fill="#cfe3ea" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<text x="376" y="232" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >2. Silicone mold</text>
+<text x="376" y="254" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >the inverse, and flexible</text>
+<line x1="470" y1="130" x2="509.0" y2="130.0" stroke="#222" stroke-width="2.5" /><path d="M515 130 L505.1 125.2 L505.1 134.8 Z" fill="#222"/>
+<path d="M590 160 V130 Q630 100 670 130 V160 Z" fill="#e3c999" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<text x="630" y="232" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >3. Cast</text>
+<text x="630" y="254" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >the part again</text>
+<text x="380" y="30" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >For a hard part: a hard master, a flexible mold, a hard cast</text>
+<text x="380" y="280" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >The mold is shown turned out of its box</text>
+</svg>
