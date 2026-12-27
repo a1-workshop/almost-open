@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" width="760" height="270" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Check a link from the bottom up</title>
+<rect width="760" height="270" fill="#fff"/>
+<rect x="180" y="25" width="460" height="44" fill="#fff" stroke="#222" stroke-width="1.5" rx="4"/><text x="260" y="52" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Meaning</text><text x="330" y="52" text-anchor="start" fill="#222" font-size="15" font-weight="400" >does the node act on it?</text>
+<rect x="180" y="77" width="460" height="44" fill="#fff" stroke="#222" stroke-width="1.5" rx="4"/><text x="260" y="104" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Messages</text><text x="330" y="104" text-anchor="start" fill="#222" font-size="15" font-weight="400" >whole lines, all fields there?</text>
+<rect x="180" y="129" width="460" height="44" fill="#fff" stroke="#222" stroke-width="1.5" rx="4"/><text x="260" y="156" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Bytes</text><text x="330" y="156" text-anchor="start" fill="#222" font-size="15" font-weight="400" >readable letters? same speed?</text>
+<rect x="180" y="181" width="460" height="44" fill="#fff6cf" stroke="#222" stroke-width="1.5" rx="4"/><text x="260" y="208" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Voltage</text><text x="330" y="208" text-anchor="start" fill="#222" font-size="15" font-weight="400" >does the line move? ground joined?</text>
+<line x1="150" y1="225" x2="150.0" y2="41.0" stroke="#28466e" stroke-width="2.5" /><path d="M150 35 L145.2 44.9 L154.8 44.9 Z" fill="#28466e"/>
+<text x="135" y="135" text-anchor="end" fill="#28466e" font-size="15" font-weight="400" >check</text>
+<text x="135" y="220" text-anchor="end" fill="#28466e" font-size="15" font-weight="400" >start here</text>
+<text x="400" y="255" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >A fault low down looks like a fault everywhere above it</text>
+</svg>

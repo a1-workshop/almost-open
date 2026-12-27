@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" width="760" height="230" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Two boards joined by a serial link</title>
+<rect width="760" height="230" fill="#fff"/>
+<rect x="60" y="40" width="200" height="140" fill="#dcebdf" stroke="#222" stroke-width="2" />
+<rect x="500" y="40" width="200" height="140" fill="#dcebdf" stroke="#222" stroke-width="2" />
+<text x="130" y="115" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Board A</text>
+<text x="630" y="115" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Board B</text>
+<text x="250" y="75" text-anchor="end" fill="#222" font-size="15" font-weight="400" >TX</text><text x="510" y="75" text-anchor="start" fill="#222" font-size="15" font-weight="400" >TX</text>
+<text x="250" y="115" text-anchor="end" fill="#222" font-size="15" font-weight="400" >RX</text><text x="510" y="115" text-anchor="start" fill="#222" font-size="15" font-weight="400" >RX</text>
+<text x="250" y="155" text-anchor="end" fill="#222" font-size="15" font-weight="400" >GND</text><text x="510" y="155" text-anchor="start" fill="#222" font-size="15" font-weight="400" >GND</text>
+<line x1="262" y1="70" x2="492.1" y2="107.0" stroke="#28466e" stroke-width="2.5" /><path d="M498 108 L489.0 101.7 L487.5 111.1 Z" fill="#28466e"/>
+<line x1="498" y1="70" x2="267.9" y2="107.0" stroke="#1c6b3a" stroke-width="2.5" /><path d="M262 108 L272.5 111.1 L271.0 101.7 Z" fill="#1c6b3a"/>
+<line x1="262" y1="150" x2="498" y2="150" stroke="#222" stroke-width="3" />
+<text x="380" y="60" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >each TX goes to the other RX</text>
+<text x="380" y="172" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >grounds joined</text>
+<text x="380" y="212" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Same voltage, same speed at both ends</text>
+</svg>
