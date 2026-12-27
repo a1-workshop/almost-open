@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Camera positions around and above an object</title>
+<rect width="760" height="320" fill="#fff"/>
+<rect x="155" y="135" width="70" height="60" fill="#e3c999" stroke="#222" stroke-width="2" />
+<text x="190" y="170" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >object</text>
+<circle cx="320" cy="165" r="9" fill="#28466e" stroke="#222" stroke-width="2" />
+<line x1="320" y1="165" x2="292" y2="165" stroke="#28466e" stroke-width="2" />
+<circle cx="303" cy="220" r="9" fill="#28466e" stroke="#222" stroke-width="2" />
+<line x1="303" y1="220" x2="278" y2="208" stroke="#28466e" stroke-width="2" />
+<circle cx="255" cy="260" r="9" fill="#28466e" stroke="#222" stroke-width="2" />
+<line x1="255" y1="260" x2="241" y2="239" stroke="#28466e" stroke-width="2" />
+<circle cx="190" cy="275" r="9" fill="#28466e" stroke="#222" stroke-width="2" />
+<line x1="190" y1="275" x2="190" y2="251" stroke="#28466e" stroke-width="2" />
+<circle cx="125" cy="260" r="9" fill="#28466e" stroke="#222" stroke-width="2" />
+<line x1="125" y1="260" x2="139" y2="239" stroke="#28466e" stroke-width="2" />
+<circle cx="77" cy="220" r="9" fill="#28466e" stroke="#222" stroke-width="2" />
+<line x1="77" y1="220" x2="102" y2="208" stroke="#28466e" stroke-width="2" />
+<circle cx="60" cy="165" r="9" fill="#28466e" stroke="#222" stroke-width="2" />
+<line x1="60" y1="165" x2="88" y2="165" stroke="#28466e" stroke-width="2" />
+<circle cx="77" cy="110" r="9" fill="#28466e" stroke="#222" stroke-width="2" />
+<line x1="77" y1="110" x2="102" y2="122" stroke="#28466e" stroke-width="2" />
+<circle cx="125" cy="70" r="9" fill="#28466e" stroke="#222" stroke-width="2" />
+<line x1="125" y1="70" x2="139" y2="91" stroke="#28466e" stroke-width="2" />
+<circle cx="190" cy="55" r="9" fill="#28466e" stroke="#222" stroke-width="2" />
+<line x1="190" y1="55" x2="190" y2="79" stroke="#28466e" stroke-width="2" />
+<circle cx="255" cy="70" r="9" fill="#28466e" stroke="#222" stroke-width="2" />
+<line x1="255" y1="70" x2="241" y2="91" stroke="#28466e" stroke-width="2" />
+<circle cx="303" cy="110" r="9" fill="#28466e" stroke="#222" stroke-width="2" />
+<line x1="303" y1="110" x2="278" y2="122" stroke="#28466e" stroke-width="2" />
+<text x="190" y="20" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >From above: a full circle, overlapping views</text>
+<rect x="500" y="215" width="80" height="60" fill="#e3c999" stroke="#222" stroke-width="2" />
+<line x1="440" y1="275" x2="720" y2="275" stroke="#222" stroke-width="3" />
+<circle cx="680" cy="245" r="9" fill="#28466e" stroke="#222" stroke-width="2" />
+<line x1="680" y1="245" x2="585" y2="245" stroke="#28466e" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="665" cy="165" r="9" fill="#28466e" stroke="#222" stroke-width="2" />
+<line x1="665" y1="165" x2="583" y2="215" stroke="#28466e" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="610" cy="95" r="9" fill="#28466e" stroke="#222" stroke-width="2" />
+<line x1="610" y1="95" x2="560" y2="212" stroke="#28466e" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="700" y="250" text-anchor="start" fill="#222" font-size="15" font-weight="400" >low</text>
+<text x="684" y="165" text-anchor="start" fill="#222" font-size="15" font-weight="400" >middle</text>
+<text x="628" y="95" text-anchor="start" fill="#222" font-size="15" font-weight="400" >high: sees the top</text>
+<text x="590" y="20" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >From the side: two or three heights</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" width="760" height="230" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Surfaces that scan badly</title>
+<rect width="760" height="230" fill="#fff"/>
+<circle cx="100" cy="100" r="50" fill="#eef3f7" stroke="#222" stroke-width="2" /><path d="M70 85 Q85 58 112 60" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round" /><path d="M70 85 Q85 58 112 60" fill="none" stroke="#aeb6bd" stroke-width="2" stroke-linejoin="round" />
+<text x="100" y="190" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Shiny</text>
+<text x="100" y="211" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >reflections move</text>
+<path d="M250 55 H320 L310 150 H260 Z" fill="none" stroke="#aeb6bd" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="285" y="190" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Clear</text>
+<text x="285" y="211" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >light passes through</text>
+<circle cx="470" cy="100" r="50" fill="#222" stroke="#222" stroke-width="2" />
+<text x="470" y="190" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Black</text>
+<text x="470" y="211" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >no light returns</text>
+<path d="M600 60 H710 V150 H670 V95 H640 V150 H600 Z" fill="#e3c999" stroke="#222" stroke-width="2" stroke-linejoin="round" /><text x="655" y="130" text-anchor="middle" fill="#8c2828" font-size="24" font-weight="400" >?</text>
+<text x="655" y="190" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Hidden</text>
+<text x="655" y="211" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >never seen</text>
+</svg>

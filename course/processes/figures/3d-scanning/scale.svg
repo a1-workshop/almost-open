@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190" width="760" height="190" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Scale to one length, then check with a second</title>
+<rect width="760" height="190" fill="#fff"/>
+<rect x="20" y="50" width="150" height="70" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="95.0" y="81.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Measure A and B</text><text x="95.0" y="99.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >with calipers</text>
+<rect x="215" y="50" width="150" height="70" fill="#f5f8ff" stroke="#222" stroke-width="2" rx="5"/><text x="290.0" y="81.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Scale the mesh</text><text x="290.0" y="99.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >so that A is right</text>
+<rect x="410" y="50" width="150" height="70" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="485.0" y="81.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Measure B</text><text x="485.0" y="99.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >in the mesh</text>
+<rect x="605" y="50" width="135" height="70" fill="#eaf5ee" stroke="#222" stroke-width="2" rx="5"/><text x="672.5" y="81.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Difference =</text><text x="672.5" y="99.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >your error</text>
+<line x1="171" y1="85" x2="208.0" y2="85.0" stroke="#222" stroke-width="2.5" /><path d="M214 85 L204.1 80.2 L204.1 89.8 Z" fill="#222"/>
+<line x1="366" y1="85" x2="403.0" y2="85.0" stroke="#222" stroke-width="2.5" /><path d="M409 85 L399.1 80.2 L399.1 89.8 Z" fill="#222"/>
+<line x1="561" y1="85" x2="598.0" y2="85.0" stroke="#222" stroke-width="2.5" /><path d="M604 85 L594.1 80.2 L594.1 89.8 Z" fill="#222"/>
+<text x="380" y="155" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Choose A as long as you can. A and B should point in different directions</text>
+</svg>
