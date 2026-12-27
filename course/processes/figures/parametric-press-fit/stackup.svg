@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" width="760" height="230" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Small errors add up when many joints meet</title>
+<rect width="760" height="230" fill="#fff"/>
+<rect x="60" y="70" width="14" height="80" fill="#e3c999" stroke="#222" stroke-width="2" />
+<rect x="130" y="70" width="14" height="80" fill="#e3c999" stroke="#222" stroke-width="2" />
+<rect x="200" y="70" width="14" height="80" fill="#e3c999" stroke="#222" stroke-width="2" />
+<rect x="270" y="70" width="14" height="80" fill="#e3c999" stroke="#222" stroke-width="2" />
+<rect x="340" y="70" width="14" height="80" fill="#e3c999" stroke="#222" stroke-width="2" />
+<rect x="410" y="70" width="14" height="80" fill="#e3c999" stroke="#222" stroke-width="2" />
+<rect x="480" y="70" width="14" height="80" fill="#e3c999" stroke="#222" stroke-width="2" />
+<rect x="550" y="70" width="14" height="80" fill="#e3c999" stroke="#222" stroke-width="2" />
+<rect x="620" y="70" width="14" height="80" fill="#e3c999" stroke="#222" stroke-width="2" />
+<rect x="40" y="150" width="640" height="24" fill="#f2e4c6" stroke="#222" stroke-width="2" />
+<path d="M58.0 150 h18 v24 h-18 Z" fill="#fff" stroke="#222" stroke-width="1.5" stroke-linejoin="round" />
+<path d="M129.6 150 h18 v24 h-18 Z" fill="#fff" stroke="#222" stroke-width="1.5" stroke-linejoin="round" />
+<path d="M201.2 150 h18 v24 h-18 Z" fill="#fff" stroke="#222" stroke-width="1.5" stroke-linejoin="round" />
+<path d="M272.8 150 h18 v24 h-18 Z" fill="#fff" stroke="#222" stroke-width="1.5" stroke-linejoin="round" />
+<path d="M344.4 150 h18 v24 h-18 Z" fill="#fff" stroke="#222" stroke-width="1.5" stroke-linejoin="round" />
+<path d="M416.0 150 h18 v24 h-18 Z" fill="#fff" stroke="#222" stroke-width="1.5" stroke-linejoin="round" />
+<path d="M487.6 150 h18 v24 h-18 Z" fill="#fff" stroke="#8c2828" stroke-width="1.5" stroke-linejoin="round" />
+<path d="M559.2 150 h18 v24 h-18 Z" fill="#fff" stroke="#8c2828" stroke-width="1.5" stroke-linejoin="round" />
+<path d="M630.8 150 h18 v24 h-18 Z" fill="#fff" stroke="#8c2828" stroke-width="1.5" stroke-linejoin="round" />
+<text x="360" y="45" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Nine ribs into one base: the first ones line up, the last ones do not</text>
+<text x="360" y="205" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400" >Test the whole row, or give the later joints more clearance</text>
+</svg>
