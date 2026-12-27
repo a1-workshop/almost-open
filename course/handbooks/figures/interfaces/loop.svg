@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" width="760" height="210" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>A person and a device in a loop</title>
+<rect width="760" height="210" fill="#fff"/>
+<rect x="40" y="70" width="160" height="70" fill="#fff6cf" stroke="#222" stroke-width="2" rx="5"/><text x="120.0" y="101.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Person</text><text x="120.0" y="119.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >wants something</text>
+<rect x="300" y="70" width="160" height="70" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="380.0" y="101.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Interface</text><text x="380.0" y="119.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >controls, display</text>
+<rect x="560" y="70" width="160" height="70" fill="#eaf5ee" stroke="#222" stroke-width="2" rx="5"/><text x="640.0" y="101.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Device</text><text x="640.0" y="119.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >does it</text>
+<line x1="201" y1="88" x2="293.0" y2="88.0" stroke="#28466e" stroke-width="2.5" /><path d="M299 88 L289.1 83.2 L289.1 92.8 Z" fill="#28466e"/>
+<line x1="461" y1="88" x2="553.0" y2="88.0" stroke="#28466e" stroke-width="2.5" /><path d="M559 88 L549.1 83.2 L549.1 92.8 Z" fill="#28466e"/>
+<line x1="559" y1="122" x2="467.0" y2="122.0" stroke="#1c6b3a" stroke-width="2.5" /><path d="M461 122 L470.9 126.8 L470.9 117.2 Z" fill="#1c6b3a"/>
+<line x1="299" y1="122" x2="207.0" y2="122.0" stroke="#1c6b3a" stroke-width="2.5" /><path d="M201 122 L210.9 126.8 L210.9 117.2 Z" fill="#1c6b3a"/>
+<text x="250" y="60" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >action</text>
+<text x="510" y="60" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >command</text>
+<text x="250" y="162" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="400" >what I see</text>
+<text x="510" y="162" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="400" >real state</text>
+<text x="380" y="197" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Show what the device reports, not what the button asked for</text>
+</svg>
