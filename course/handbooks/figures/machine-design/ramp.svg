@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Ramp the speed up and down</title>
+<rect width="760" height="240" fill="#fff"/>
+<line x1="90" y1="40" x2="90" y2="180" stroke="#222" stroke-width="2" />
+<line x1="90" y1="180" x2="700" y2="180" stroke="#222" stroke-width="2" />
+<path d="M100 180 L200 80 H500 L600 180" fill="none" stroke="#1c6b3a" stroke-width="3" stroke-linejoin="round" />
+<path d="M100 180 V60 H180" fill="none" stroke="#8c2828" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="190" y="58" text-anchor="start" fill="#8c2828" font-size="15" font-weight="400" >started at full speed: loses steps</text>
+<text x="350" y="105" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="400" >cruise</text>
+<text x="150" y="165" text-anchor="middle" fill="#1c6b3a" font-size="13" font-weight="400" dx="38">speed up</text>
+<text x="545" y="165" text-anchor="middle" fill="#1c6b3a" font-size="13" font-weight="400" dx="-45">slow down</text>
+<text x="82" y="50" text-anchor="end" fill="#222" font-size="15" font-weight="400" >speed</text>
+<text x="690" y="203" text-anchor="end" fill="#222" font-size="15" font-weight="400" >time →</text>
+<text x="350" y="225" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >The controller does not know that steps were lost unless a sensor tells it</text>
+</svg>
