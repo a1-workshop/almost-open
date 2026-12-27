@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 190" width="760" height="190" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>From design to order</title>
+<rect width="760" height="190" fill="#fff"/>
+<rect x="12" y="50" width="134" height="64" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="79.0" y="78.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Set the maker’s</text><text x="79.0" y="96.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >limits</text>
+<rect x="162" y="50" width="134" height="64" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="229.0" y="78.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Rules checks</text><text x="229.0" y="96.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >clean</text>
+<rect x="312" y="50" width="134" height="64" fill="#fff" stroke="#222" stroke-width="2" rx="5"/><text x="379.0" y="78.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Print at 1:1,</text><text x="379.0" y="96.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >place parts</text>
+<rect x="462" y="50" width="134" height="64" fill="#fff6cf" stroke="#222" stroke-width="2" rx="5"/><text x="529.0" y="78.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Export, open in</text><text x="529.0" y="96.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >another viewer</text>
+<rect x="612" y="50" width="134" height="64" fill="#eaf5ee" stroke="#222" stroke-width="2" rx="5"/><text x="679.0" y="78.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Order, save</text><text x="679.0" y="96.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >the files</text>
+<line x1="147" y1="82" x2="155.0" y2="82.0" stroke="#222" stroke-width="2.5" /><path d="M161 82 L151.1 77.2 L151.1 86.8 Z" fill="#222"/>
+<line x1="297" y1="82" x2="305.0" y2="82.0" stroke="#222" stroke-width="2.5" /><path d="M311 82 L301.1 77.2 L301.1 86.8 Z" fill="#222"/>
+<line x1="447" y1="82" x2="455.0" y2="82.0" stroke="#222" stroke-width="2.5" /><path d="M461 82 L451.1 77.2 L451.1 86.8 Z" fill="#222"/>
+<line x1="597" y1="82" x2="605.0" y2="82.0" stroke="#222" stroke-width="2.5" /><path d="M611 82 L601.1 77.2 L601.1 86.8 Z" fill="#222"/>
+<text x="380" y="150" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Any change after a check sends you back to the rules checks</text>
+</svg>

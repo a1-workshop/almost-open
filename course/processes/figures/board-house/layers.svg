@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 229" width="760" height="229" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Layers of a two-sided board</title>
+<rect width="760" height="229" fill="#fff"/>
+<text x="225" y="28" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Layers shown apart</text>
+<rect x="60" y="45" width="330" height="8" fill="#fff" stroke="#222" stroke-width="2" />
+<line x1="390" y1="49.0" x2="430" y2="49.0" stroke="#222" stroke-width="2" />
+<text x="436" y="54.0" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Silkscreen: labels</text>
+<rect x="60" y="68" width="330" height="10" fill="#7fae8a" stroke="#222" stroke-width="2" />
+<line x1="390" y1="73.0" x2="430" y2="73.0" stroke="#222" stroke-width="2" />
+<text x="436" y="78.0" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Solder mask: stops bridges</text>
+<rect x="60" y="93" width="330" height="8" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<line x1="390" y1="97.0" x2="430" y2="97.0" stroke="#222" stroke-width="2" />
+<text x="436" y="102.0" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Copper: traces and pads</text>
+<rect x="60" y="116" width="330" height="40" fill="#d8cf9f" stroke="#222" stroke-width="2" />
+<line x1="390" y1="136.0" x2="430" y2="136.0" stroke="#222" stroke-width="2" />
+<text x="436" y="141.0" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Board: glass and resin</text>
+<rect x="60" y="171" width="330" height="8" fill="#d08a4e" stroke="#222" stroke-width="2" />
+<line x1="390" y1="175.0" x2="430" y2="175.0" stroke="#222" stroke-width="2" />
+<text x="436" y="180.0" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Copper: second side</text>
+<rect x="60" y="194" width="330" height="10" fill="#7fae8a" stroke="#222" stroke-width="2" />
+<line x1="390" y1="199.0" x2="430" y2="199.0" stroke="#222" stroke-width="2" />
+<text x="436" y="204.0" text-anchor="start" fill="#222" font-size="15" font-weight="400" >Solder mask</text>
+</svg>
