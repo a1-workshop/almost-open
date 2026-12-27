@@ -10,6 +10,9 @@ Public learner materials (`course/`, README) are not Cursor instructions. Standi
 - Completely open: do **not** reintroduce `student/`, `instructor/`, facilitator-only paths, or audience gates.
 - Do not invent lecture transcripts where evidence is missing. Gaps stay gaps.
 - Prefer FOSS worked paths; commercial tools are catalog alternatives, not mandates.
+- Handbook format and stages: `course/handbooks.md`. Process pages stay drafts until a trained operator validates them at a machine.
+- Do not name students, private individuals or private source repos, and do not copy student media or their measured results.
+- Do not use another workshop’s name, logo or branding in the course or handbooks.
 - Lab safety and local machine settings override any number in a guide.
 
 ## Site

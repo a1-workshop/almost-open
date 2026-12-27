@@ -1,4 +1,4 @@
-<nav class="doc__side" aria-label="Weeks">
+<nav class="doc__side" aria-label="Course">
   <p class="doc__side-label">Weeks</p>
   <ol class="week-nav">
     {% for week in collections.weeks %}
@@ -9,4 +9,24 @@
     </li>
     {% endfor %}
   </ol>
+  <p class="doc__side-label">Processes</p>
+  <ul class="week-nav">
+    {% for item in collections.processes %}
+    <li><a href="{{ item.url | url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.data.shortTitle or item.data.title }}</a></li>
+    {% endfor %}
+  </ul>
+  {% if collections.handbooks.length %}
+  <p class="doc__side-label">Subjects</p>
+  <ul class="week-nav">
+    {% for item in collections.handbooks %}
+    <li><a href="{{ item.url | url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.data.shortTitle or item.data.title }}</a></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+  <p class="doc__side-label">Topics</p>
+  <ul class="week-nav">
+    {% for item in collections.topics %}
+    <li><a href="{{ item.url | url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.data.shortTitle or item.data.title }}</a></li>
+    {% endfor %}
+  </ul>
 </nav>
