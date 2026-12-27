@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Up-cut, down-cut and compression bits</title>
+<rect width="760" height="300" fill="#fff"/>
+<text x="380" y="24" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >Blue arrows show which way the bit pushes chips and wood</text>
+<rect x="117" y="40" width="26" height="120" fill="#eee" stroke="#222" stroke-width="2" />
+<line x1="117" y1="60" x2="143" y2="45" stroke="#667" stroke-width="2" />
+<line x1="117" y1="85" x2="143" y2="70" stroke="#667" stroke-width="2" />
+<line x1="117" y1="110" x2="143" y2="95" stroke="#667" stroke-width="2" />
+<line x1="117" y1="135" x2="143" y2="120" stroke="#667" stroke-width="2" />
+<rect x="50" y="170" width="160" height="34" fill="#e3c999" stroke="#222" stroke-width="2" />
+<rect x="117" y="150" width="26" height="54" fill="#fff" stroke="#222" stroke-width="1.5" />
+<text x="130" y="240" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Up-cut</text>
+<text x="130" y="262" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >clean bottom,</text>
+<text x="130" y="281" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >top may splinter</text>
+<line x1="160" y1="150" x2="160.0" y2="86.0" stroke="#28466e" stroke-width="2.5" /><path d="M160 80 L155.2 89.9 L164.8 89.9 Z" fill="#28466e"/>
+<rect x="367" y="40" width="26" height="120" fill="#eee" stroke="#222" stroke-width="2" />
+<line x1="367" y1="60" x2="393" y2="75" stroke="#667" stroke-width="2" />
+<line x1="367" y1="85" x2="393" y2="100" stroke="#667" stroke-width="2" />
+<line x1="367" y1="110" x2="393" y2="125" stroke="#667" stroke-width="2" />
+<line x1="367" y1="135" x2="393" y2="150" stroke="#667" stroke-width="2" />
+<rect x="300" y="170" width="160" height="34" fill="#e3c999" stroke="#222" stroke-width="2" />
+<rect x="367" y="150" width="26" height="54" fill="#fff" stroke="#222" stroke-width="1.5" />
+<text x="380" y="240" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Down-cut</text>
+<text x="380" y="262" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >clean top,</text>
+<text x="380" y="281" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >chips pack the slot</text>
+<line x1="410" y1="80" x2="410.0" y2="144.0" stroke="#28466e" stroke-width="2.5" /><path d="M410 150 L414.8 140.1 L405.2 140.1 Z" fill="#28466e"/>
+<rect x="617" y="40" width="26" height="120" fill="#eee" stroke="#222" stroke-width="2" />
+<line x1="617" y1="60" x2="643" y2="45" stroke="#667" stroke-width="2" />
+<line x1="617" y1="85" x2="643" y2="70" stroke="#667" stroke-width="2" />
+<line x1="617" y1="110" x2="643" y2="95" stroke="#667" stroke-width="2" />
+<line x1="617" y1="135" x2="643" y2="120" stroke="#667" stroke-width="2" />
+<rect x="550" y="170" width="160" height="34" fill="#e3c999" stroke="#222" stroke-width="2" />
+<rect x="617" y="150" width="26" height="54" fill="#fff" stroke="#222" stroke-width="1.5" />
+<text x="630" y="240" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Compression</text>
+<text x="630" y="262" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >both faces clean</text>
+<text x="630" y="281" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >at full depth</text>
+<line x1="660" y1="80" x2="660.0" y2="106.0" stroke="#28466e" stroke-width="2.5" /><path d="M660 112 L664.8 102.1 L655.2 102.1 Z" fill="#28466e"/>
+<line x1="660" y1="152" x2="660.0" y2="126.0" stroke="#28466e" stroke-width="2.5" /><path d="M660 120 L655.2 129.9 L664.8 129.9 Z" fill="#28466e"/>
+</svg>

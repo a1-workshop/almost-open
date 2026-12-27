@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 275" width="760" height="275" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Z zero at the top of the sheet, and set wrongly at the bed</title>
+<rect width="760" height="275" fill="#fff"/>
+<rect x="60" y="170" width="260" height="34" fill="#d9cbb0" stroke="#222" stroke-width="2" />
+<rect x="60" y="120" width="260" height="50" fill="#e3c999" stroke="#222" stroke-width="2" />
+<rect x="178" y="40" width="24" height="134" fill="#eee" stroke="#222" stroke-width="2" />
+<line x1="40" y1="120" x2="340" y2="120" stroke="#28466e" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="336" y="113" text-anchor="end" fill="#28466e" font-size="15" font-weight="400" >Z zero</text>
+<text x="190" y="236" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="700" >File and machine agree</text>
+<text x="190" y="257" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >cuts just into the spoilboard</text>
+<rect x="440" y="170" width="260" height="34" fill="#d9cbb0" stroke="#222" stroke-width="2" />
+<rect x="440" y="120" width="260" height="50" fill="#e3c999" stroke="#222" stroke-width="2" />
+<rect x="558" y="40" width="24" height="164" fill="#eee" stroke="#222" stroke-width="2" />
+<line x1="420" y1="170" x2="720" y2="170" stroke="#28466e" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="716" y="163" text-anchor="end" fill="#28466e" font-size="15" font-weight="400" >Z zero</text>
+<text x="570" y="236" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="700" >File: top. Machine: bed</text>
+<text x="570" y="257" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >cuts too deep by one sheet</text>
+</svg>

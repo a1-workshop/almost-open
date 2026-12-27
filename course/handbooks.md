@@ -14,13 +14,14 @@ These handbooks are **general**. Equipment, materials and rules differ from shop
 | Stage | Meaning |
 | --- | --- |
 | **Planned** | No handbook page yet; the week page covers the subject |
-| **Draft** | All five parts are written. Not checked at a machine |
-| **Validated** | A trained operator has followed it at a named machine and signed it off, with a date |
+| **Draft** | All five parts are written. Not checked in a shop |
+| **Illustrated draft** | Full text, line drawings, tests and record tables. Not checked in a shop |
+| **Validated** | One shop has filled it in, followed it on its own equipment and signed it off, with a date |
 
 | Subject | Week | Stage |
 | --- | --- | --- |
 | [Vinyl cutting](processes/vinyl-cutting.md) | 2 | Draft |
-| [Laser cutting](processes/laser-cutting.md) | 2 | Draft, complete and illustrated: the model for the rest |
+| [Laser cutting](processes/laser-cutting.md) | 2 | Illustrated draft |
 | [Parametric press-fit](processes/parametric-press-fit.md) | 2, 7 | Draft |
 | [FDM printing](processes/fdm-printing.md) | 4 | Draft |
 | [Resin printing](processes/resin-printing.md) | 4 | Draft |
@@ -28,7 +29,7 @@ These handbooks are **general**. Equipment, materials and rules differ from shop
 | [Board milling](processes/pcb-milling.md) | 6 | Draft |
 | [Board house](processes/board-house.md) | 6 | Draft |
 | [Soldering](processes/soldering.md) | 6 | Draft |
-| [CNC routing](processes/cnc-routing.md) | 7 | Draft |
+| [CNC routing](processes/cnc-routing.md) | 7 | Illustrated draft |
 | [Molding and casting](processes/molding-casting.md) | 11 | Draft |
 | [Composites](processes/composites.md) | 11 | Draft |
 | [Documentation and version control](weeks/02-cutting-docs.md) | 1, 2 | Planned |
