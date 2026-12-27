@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Weed, cover with transfer tape, lift, place, rub</title>
+<rect width="760" height="220" fill="#fff"/>
+<rect x="25" y="130" width="120" height="10" fill="#fff" stroke="#222" stroke-width="2" />
+<rect x="55" y="122" width="60" height="8" fill="#d06a6a" stroke="#222" stroke-width="2" />
+<text x="85" y="180" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >1. Cut</text>
+<text x="85" y="201" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >film and waste</text>
+<rect x="172" y="130" width="120" height="10" fill="#fff" stroke="#222" stroke-width="2" />
+<rect x="202" y="122" width="60" height="8" fill="#d06a6a" stroke="#222" stroke-width="2" />
+<text x="232" y="180" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >2. Weed</text>
+<text x="232" y="201" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >waste peeled off</text>
+<rect x="319" y="130" width="120" height="10" fill="#fff" stroke="#222" stroke-width="2" />
+<rect x="349" y="122" width="60" height="8" fill="#d06a6a" stroke="#222" stroke-width="2" />
+<text x="379" y="180" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >3. Tape</text>
+<text x="379" y="201" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >rubbed on the design</text>
+<rect x="25" y="122" width="30" height="8" fill="#e8b7b7" stroke="#222" stroke-width="2" />
+<rect x="115" y="122" width="30" height="8" fill="#e8b7b7" stroke="#222" stroke-width="2" />
+<path d="M262 122 Q240 60 190 75 L190 82 Q235 70 252 122 Z" fill="#e8b7b7" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<rect x="324" y="113" width="110" height="8" fill="#cfe3ea" stroke="#222" stroke-width="2" />
+<rect x="471" y="60" width="110" height="8" fill="#cfe3ea" stroke="#222" stroke-width="2" />
+<rect x="496" y="68" width="60" height="8" fill="#d06a6a" stroke="#222" stroke-width="2" />
+<rect x="466" y="130" width="120" height="10" fill="#fff" stroke="#222" stroke-width="2" />
+<line x1="526" y1="115" x2="526.0" y2="88.0" stroke="#28466e" stroke-width="2.5" /><path d="M526 82 L521.2 91.9 L530.8 91.9 Z" fill="#28466e"/>
+<text x="526" y="180" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >4. Lift</text>
+<text x="526" y="201" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >backing stays</text>
+<rect x="613" y="130" width="125" height="14" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<rect x="645" y="122" width="60" height="8" fill="#d06a6a" stroke="#222" stroke-width="2" />
+<path d="M620 113 H700 Q728 108 725 70 L718 70 Q718 104 696 106 H620 Z" fill="#cfe3ea" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<text x="676" y="180" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >5. Place</text>
+<text x="676" y="201" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >rub, peel tape low</text>
+</svg>

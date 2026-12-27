@@ -20,14 +20,14 @@ These handbooks are **general**. Equipment, materials and rules differ from shop
 
 | Subject | Week | Stage |
 | --- | --- | --- |
-| [Vinyl cutting](processes/vinyl-cutting.md) | 2 | Draft |
+| [Vinyl cutting](processes/vinyl-cutting.md) | 2 | Illustrated draft |
 | [Laser cutting](processes/laser-cutting.md) | 2 | Illustrated draft |
-| [Parametric press-fit](processes/parametric-press-fit.md) | 2, 7 | Draft |
+| [Parametric press-fit](processes/parametric-press-fit.md) | 2, 7 | Illustrated draft |
 | [FDM printing](processes/fdm-printing.md) | 4 | Illustrated draft |
 | [Resin printing](processes/resin-printing.md) | 4 | Illustrated draft |
-| [3D scanning](processes/3d-scanning.md) | 4 | Draft |
+| [3D scanning](processes/3d-scanning.md) | 4 | Illustrated draft |
 | [Board milling](processes/pcb-milling.md) | 6 | Illustrated draft |
-| [Board house](processes/board-house.md) | 6 | Draft |
+| [Board house](processes/board-house.md) | 6 | Illustrated draft |
 | [Soldering](processes/soldering.md) | 6 | Illustrated draft |
 | [CNC routing](processes/cnc-routing.md) | 7 | Illustrated draft |
 | [Molding and casting](processes/molding-casting.md) | 11 | Illustrated draft |

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>The blade tip trails behind the holder</title>
+<rect width="760" height="260" fill="#fff"/>
+<circle cx="150" cy="100" r="38" fill="#eee" stroke="#222" stroke-width="2" />
+<circle cx="150" cy="100" r="3" fill="#222" stroke="#222" stroke-width="2" />
+<path d="M150 100 L112 140 L122 146 Z" fill="#999" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<line x1="114" y1="155" x2="150" y2="155" stroke="#28466e" stroke-width="1.8" /><line x1="114" y1="149" x2="114" y2="161" stroke="#28466e" stroke-width="2" /><line x1="150" y1="149" x2="150" y2="161" stroke="#28466e" stroke-width="2" /><text x="132.0" y="175" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >offset</text>
+<text x="150" y="45" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >blade holder, from above</text>
+<line x1="200" y1="100" x2="244.4" y2="82.2" stroke="#28466e" stroke-width="2.5" /><path d="M250 80 L239.0 79.2 L242.6 88.1 Z" fill="#28466e"/>
+<text x="410" y="45" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Offset too small</text>
+<path d="M350 180 V95 Q350 75 372 75 H470 V180 Z" fill="#fbe9e9" stroke="#8c2828" stroke-width="2.5" stroke-linejoin="round" />
+<text x="410" y="215" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400" >corners cut round</text>
+<text x="640" y="45" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Offset right</text>
+<path d="M580 180 V75 H700 V180 Z" fill="#eaf5ee" stroke="#1c6b3a" stroke-width="2.5" stroke-linejoin="round" />
+<text x="640" y="215" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="400" >corners sharp</text>
+</svg>
