@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" width="760" height="230" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Test in the middle and throw away the good half</title>
+<rect width="760" height="230" fill="#fff"/>
+<rect x="12" y="60" width="110" height="56" fill="#eaf5ee" stroke="#222" stroke-width="2" rx="5"/><text x="67.0" y="93.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Supply</text>
+<rect x="137" y="60" width="110" height="56" fill="#eaf5ee" stroke="#222" stroke-width="2" rx="5"/><text x="192.0" y="93.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Regulator</text>
+<rect x="262" y="60" width="110" height="56" fill="#eaf5ee" stroke="#222" stroke-width="2" rx="5"/><text x="317.0" y="93.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Chip</text>
+<rect x="387" y="60" width="110" height="56" fill="#fbe9e9" stroke="#222" stroke-width="2" rx="5"/><text x="442.0" y="93.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Pin</text>
+<rect x="512" y="60" width="110" height="56" fill="#fbe9e9" stroke="#222" stroke-width="2" rx="5"/><text x="567.0" y="93.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Driver</text>
+<rect x="637" y="60" width="110" height="56" fill="#fbe9e9" stroke="#222" stroke-width="2" rx="5"/><text x="692.0" y="93.0" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >Motor</text>
+<line x1="123" y1="88" x2="130.0" y2="88.0" stroke="#222" stroke-width="2.5" /><path d="M136 88 L126.1 83.2 L126.1 92.8 Z" fill="#222"/>
+<line x1="248" y1="88" x2="255.0" y2="88.0" stroke="#222" stroke-width="2.5" /><path d="M261 88 L251.1 83.2 L251.1 92.8 Z" fill="#222"/>
+<line x1="373" y1="88" x2="380.0" y2="88.0" stroke="#222" stroke-width="2.5" /><path d="M386 88 L376.1 83.2 L376.1 92.8 Z" fill="#222"/>
+<line x1="498" y1="88" x2="505.0" y2="88.0" stroke="#222" stroke-width="2.5" /><path d="M511 88 L501.1 83.2 L501.1 92.8 Z" fill="#222"/>
+<line x1="623" y1="88" x2="630.0" y2="88.0" stroke="#222" stroke-width="2.5" /><path d="M636 88 L626.1 83.2 L626.1 92.8 Z" fill="#222"/>
+<line x1="380" y1="165" x2="380.0" y2="128.0" stroke="#28466e" stroke-width="2.5" /><path d="M380 122 L375.2 131.9 L384.8 131.9 Z" fill="#28466e"/>
+<text x="380" y="185" text-anchor="middle" fill="#28466e" font-size="15" font-weight="400" >1. Measure here first: is the chip’s signal right?</text>
+<text x="190" y="40" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="400" >if yes, this half is good</text>
+<text x="565" y="40" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400" >the fault is in this half</text>
+<text x="380" y="212" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >2. Then measure in the middle of the half that is left</text>
+</svg>
