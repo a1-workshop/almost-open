@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" width="760" height="230" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Twice the thickness is eight times the stiffness</title>
+<rect width="760" height="230" fill="#fff"/>
+<rect x="40" y="40" width="20" height="120" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<path d="M60 80 Q200 82 320 130 L317 140 Q198 92 60 90 Z" fill="#e3c999" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<line x1="318" y1="85" x2="318.0" y2="119.0" stroke="#8c2828" stroke-width="2.5" /><path d="M318 125 L322.8 115.1 L313.2 115.1 Z" fill="#8c2828"/>
+<text x="318" y="75" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400" >load</text>
+<text x="180" y="190" text-anchor="middle" fill="#222" font-size="15" font-weight="700" >Thickness t</text>
+<text x="180" y="211" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >bends 8 units</text>
+<rect x="420" y="40" width="20" height="120" fill="#d5dde5" stroke="#222" stroke-width="2" />
+<path d="M440 75 Q580 75 700 81 L699 101 Q580 95 440 95 Z" fill="#e3c999" stroke="#222" stroke-width="2" stroke-linejoin="round" />
+<line x1="698" y1="40" x2="698.0" y2="72.0" stroke="#8c2828" stroke-width="2.5" /><path d="M698 78 L702.8 68.1 L693.2 68.1 Z" fill="#8c2828"/>
+<text x="698" y="30" text-anchor="middle" fill="#8c2828" font-size="15" font-weight="400" >same load</text>
+<text x="560" y="190" text-anchor="middle" fill="#1c6b3a" font-size="15" font-weight="700" >Thickness 2t</text>
+<text x="560" y="211" text-anchor="middle" fill="#222" font-size="15" font-weight="400" >bends 1 unit</text>
+</svg>
